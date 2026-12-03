@@ -108,8 +108,8 @@ h1 em { background: linear-gradient(transparent 66%, var(--sakura-soft) 66% 92%,
 .lang span { font-size: 19px; }
 .lang small { font-size: 11px; font-weight: 700; color: var(--ink2); }
 .lang:hover { background: var(--mint); }
-.lang[aria-pressed="true"] { background: var(--aqua-ink); color: #fff; }
-.lang[aria-pressed="true"] small { color: #bdeaf2; }
+.lang[aria-pressed="true"] { background: linear-gradient(180deg, var(--aqua-hi), var(--aqua)); color: var(--aqua-ink); box-shadow: 0 3px 0 var(--aqua-lip); } /* the blue of the buttons */
+.lang[aria-pressed="true"] small { color: var(--aqua-ink); }
 
 .stage { position: relative; display: grid; justify-items: center; width: min(100%, 490px); }
 .sun { position: absolute; top: -26px; right: 26px; width: 250px; aspect-ratio: 1; border-radius: 50%; background: #ffdf86; opacity: .8; }
