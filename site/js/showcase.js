@@ -42,7 +42,7 @@ function initTabs(root, tablist) {
   });
 }
 
-// five screenshots on a circle: the active one in front, its neighbours fanned out behind
+// the screenshots (five or more) on a circle: the active one in front, its neighbours fanned out behind
 function initPhones(root, reduceMotion) {
   const items = [...root.querySelectorAll('.phone')];
   const ui = root.closest('.panel-visual');

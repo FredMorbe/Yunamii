@@ -4,7 +4,7 @@
 const canvas = document.getElementById('scene');
 const ctx = canvas.getContext('2d');
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-// the pictures are found from this file, not from the page, so that a page in a folder (lingo/) can use the hero as well
+// the pictures are found from this file, not from the page
 const HERO_ASSETS = new URL('../assets/hero/', import.meta.url).href;
 
 // ---- World (tree.png coordinate space, 1254 x 1254, plus margin) ----------
@@ -51,10 +51,6 @@ function buildBackdrop() {
   const ix = cr.left - hr.left + ISLAND.fx * cr.width, iy = cr.top - hr.top + ISLAND.fy * cr.height;
   const dpr = Math.min(window.devicePixelRatio || 1, 2);
   const k = cr.width / WORLD.w; // css px per world unit
-  // where the island is, for things that are set against it (the phone on the product page): CSS px in the hero, and CSS px per world unit
-  hero.style.setProperty('--island-x', `${ix.toFixed(1)}px`);
-  hero.style.setProperty('--island-y', `${iy.toFixed(1)}px`);
-  hero.style.setProperty('--island-k', k.toFixed(4));
   const W = Math.round(vw * dpr), H = Math.round(vh * dpr);
   if (bgInfo && bgInfo.W === W && bgInfo.H === H && bgInfo.px === ix * dpr && bgInfo.py === iy * dpr && bgInfo.k === k * dpr) return;
   const yH = Math.max(Math.round(H * 0.15), Math.round((iy - 0.33 * vh) * dpr)); // horizon, in device px of the water layer

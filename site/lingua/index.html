@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Yunamii Lingua — Learn Mandarin, Japanese and Korean with pictures</title>
+  <meta name="description" content="Yunamii Lingua teaches Mandarin, Japanese and Korean the picture-first way: see it, hear it, learn the word. Works offline, no account, no ads. Coming soon.">
+  <meta name="theme-color" content="#eef9fb">
+  <meta property="og:title" content="Yunamii Lingua — See it. Hear it. Learn the word.">
+  <meta property="og:description" content="Learn Mandarin, Japanese and Korean with pictures, short lessons and small games. Coming soon.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yunamii.com/lingua/">
+  <meta property="og:image" content="https://yunamii.com/lingua/assets/promo/learn-with-pictures.webp">
+  <link rel="canonical" href="https://yunamii.com/lingua/">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <!-- The page is set in the app's own look and fonts (tools/build-lingo-fonts.py). The first screen is the headline and the word card. -->
+  <link rel="preload" href="assets/fonts/nunito-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/nunito-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/words/cat.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="modulepreload" href="lingo.js">
+  <link rel="modulepreload" href="../js/ui.js">
+  <link rel="stylesheet" href="lingo.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<header class="head" id="head">
+  <div class="wrap head-in">
+    <a href="../" class="logo" aria-label="Yunamii Studio — main page"><span class="logomark" aria-hidden="true"></span><span class="logo-name" aria-hidden="true"></span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#inside">Learn</a><a href="#practice">Practice</a><a href="#languages">Languages</a><a href="#privacy">Privacy</a>
+    </nav>
+    <!-- "Notify me" has no function yet, here and below (aria-disabled). TODO: connect it once there is a way to sign up -->
+    <button type="button" class="btn btn--small head-cta" aria-disabled="true">Notify me</button>
+    <button type="button" class="hamburger" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileOverlay"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- ============ HERO: the app's own loop to try: pick a picture and a language, see the word, hear it ============ -->
+  <section class="hero" id="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="brandline"><img src="assets/icon.webp" alt="" width="56" height="56"><span>Yunamii Lingua</span><span class="soon">Coming soon</span></p>
+        <h1 id="heroTitle">See it. Hear it.<br><em>Learn the word.</em></h1>
+        <p class="lead">Learn Mandarin, Japanese or Korean the picture-first way: you see the thing, hear the word and only then read it. Short lessons and small games make it easy to come back.</p>
+        <div class="actions">
+          <button type="button" class="btn" aria-disabled="true">Notify me</button>
+          <a href="#inside" class="btn btn--ghost">Look inside</a>
+        </div>
+        <ul class="promise"><li>Works offline</li><li>No account</li><li>No ads</li></ul>
+      </div>
+
+      <div class="try" id="try">
+        <div class="langs" role="group" aria-label="Language of the card">
+          <button type="button" class="lang" data-lang="zh" aria-pressed="true"><span lang="zh-Hant">中文</span><small>Chinese</small></button>
+          <button type="button" class="lang" data-lang="ja" aria-pressed="false"><span lang="ja">日本語</span><small>Japanese</small></button>
+          <button type="button" class="lang" data-lang="ko" aria-pressed="false"><span lang="ko">한국어</span><small>Korean</small></button>
+        </div>
+
+        <div class="stage">
+          <span class="sun" aria-hidden="true"></span>
+          <!-- the same picture in the other two languages, peeking out behind the card (lingo.js fills them) -->
+          <button type="button" class="peek peek--left" data-peek><span class="peek-word"></span><small></small></button>
+          <button type="button" class="peek peek--right" data-peek><span class="peek-word"></span><small></small></button>
+
+          <div class="card" id="card" lang="zh-Hant">
+            <div class="card-pic"><img id="cardPic" src="assets/words/cat.webp" alt="A cat made of coloured paper" width="512" height="512"></div>
+            <div aria-live="polite">
+              <p class="card-reading" id="cardReading">māo · ㄇㄠ</p>
+              <p class="card-word" id="cardWord">貓</p>
+              <p class="card-meaning" id="cardMeaning" lang="en">cat</p>
+            </div>
+            <button type="button" class="hear" id="hear" lang="en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.500L13 19V5L7.500 9.500H4Z"/><path class="hear-wave" d="M16 9a4.500 4.500 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11"/></svg>Hear it</button>
+            <p class="card-note" id="voiceNote" role="status" lang="en" hidden></p>
+          </div>
+        </div>
+
+        <div class="picks" role="group" aria-label="Picture on the card">
+          <button type="button" class="pick" data-word="cat" aria-pressed="true"><img src="assets/words/cat.webp" alt="Cat" width="512" height="512"></button>
+          <button type="button" class="pick" data-word="bird" aria-pressed="false"><img src="assets/words/bird.webp" alt="Bird" width="512" height="512"></button>
+          <button type="button" class="pick" data-word="fish" aria-pressed="false"><img src="assets/words/fish.webp" alt="Fish" width="512" height="512"></button>
+          <button type="button" class="pick" data-word="tea" aria-pressed="false"><img src="assets/words/tea.webp" alt="Tea" width="512" height="512"></button>
+          <button type="button" class="pick" data-word="flower" aria-pressed="false"><img src="assets/words/flower.webp" alt="Flower" width="512" height="512"></button>
+        </div>
+      </div>
+    </div>
+    <svg class="hills" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#b9e3da" d="M0 78C170 20 340 30 520 76s360 62 560 8 280-52 360-30v96H0Z"/>
+      <path fill="#f8ddb6" d="M0 118c200-52 390-34 590 0s350 18 520-22 250-28 330-8v62H0Z"/>
+      <path fill="#f3fbfc" d="M0 132c230-30 430 8 660 6s390-40 570-34 150 18 210 26v20H0Z"/>
+    </svg>
+  </section>
+
+  <!-- ============ LEARN: the app's store pictures in a row ============ -->
+  <section class="learn" id="inside" aria-labelledby="learnTitle">
+    <div class="wrap section-head reveal">
+      <div><p class="kicker">Learn</p><h2 id="learnTitle">Pictures first, <em>words second.</em></h2></div>
+      <p>Most new words arrive as a small paper-collage picture; the others get a card with a note and an example. Then you build sentences from words you already know, on a course that winds across a painted island.</p>
+    </div>
+    <div class="rail reveal" data-rail>
+      <ul class="rail-track" tabindex="0" aria-label="Screens of the lessons">
+        <li><img class="shot" src="assets/store/three-languages.webp" alt="Three languages, your journey: a scene card with a cat between the Japanese and the Korean course map" width="720" height="1280" loading="lazy" decoding="async"></li>
+        <li><img class="shot" src="assets/store/learn-japanese.webp" alt="Learn Japanese with pictures: a paper-collage budgie above the word 鳥, tori, bird" width="720" height="1280" loading="lazy" decoding="async"></li>
+        <li><img class="shot" src="assets/store/learn-hangul.webp" alt="Get to know Hangul: a Korean word card with a goldfish and its pronunciation" width="720" height="1280" loading="lazy" decoding="async"></li>
+        <li><img class="shot" src="assets/store/sentence-building.webp" alt="Build your first sentences: word tiles for the sentence I am a student" width="720" height="1280" loading="lazy" decoding="async"></li>
+        <li><img class="shot" src="assets/store/grammar.webp" alt="Make sense of grammar: the Mandarin pattern A is B with an example sentence" width="720" height="1280" loading="lazy" decoding="async"></li>
+        <li><img class="shot" src="assets/store/course-map.webp" alt="Explore your learning island: the painted course map with a winding path" width="720" height="1280" loading="lazy" decoding="async"></li>
+      </ul>
+      <div class="wrap rail-ui">
+        <ul class="chips"><li>Level quiz</li><li>Checkpoints</li><li>Pinyin or Zhuyin</li><li>Rōmaji or furigana</li><li>Romaja</li></ul>
+        <div class="arrows">
+          <button type="button" class="arrow" data-rail-prev aria-label="Previous screens">‹</button>
+          <button type="button" class="arrow" data-rail-next aria-label="Next screens">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRACTICE: the app's night look ============ -->
+  <section class="dusk" id="practice" aria-labelledby="practiceTitle">
+    <div class="wrap dusk-in">
+      <div class="reveal">
+        <p class="kicker">Practice</p>
+        <h2 id="practiceTitle">Practice that feels <em>like play.</em></h2>
+        <p class="dusk-lead">Review brings back the words that are due. In between, short games keep them fresh.</p>
+        <ul class="games">
+          <li><b>Lantern festival</b><span>find the lantern with the right character</span></li>
+          <li><b>Match madness</b><span>pair the words you know, fast</span></li>
+          <li><b>Speed round</b><span>a quick run through what you have learned</span></li>
+          <li><b>Tone swipe</b><span>listen and swipe the line of a Mandarin tone</span></li>
+          <li><b>Dictionary</b><span>search a word, or draw the character with your finger</span></li>
+        </ul>
+      </div>
+      <div class="fan reveal">
+        <img src="assets/store/picture-matching.webp" alt="Match words to pictures: Chinese words for cat, dog and fish beside three animal pictures" width="720" height="1280" loading="lazy" decoding="async">
+        <img src="assets/store/lantern-game.webp" alt="Learn characters through play: the lantern game with floating lanterns at night" width="720" height="1280" loading="lazy" decoding="async">
+        <img src="assets/store/writing-systems.webp" alt="Learn new writing systems: the hiragana chart with romaji" width="720" height="1280" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HABIT: daily goal, streak and the two looks ============ -->
+  <section class="stay" id="habit" aria-labelledby="stayTitle">
+    <div class="wrap stay-in">
+      <div class="reveal">
+        <p class="kicker">Stay with it</p>
+        <h2 id="stayTitle">A little <em>every day.</em></h2>
+        <p>Set a daily goal, keep your streak, finish quests to open a chest and collect medals along the way. By day or by night, in a light or a dark look.</p>
+      </div>
+      <ul class="duo reveal">
+        <li><img class="shot" src="assets/store/daily-goal.webp" alt="Set a daily goal: the home screen with the next lesson, review, daily quests and the daily goal" width="720" height="1280" loading="lazy" decoding="async"></li>
+        <li><img class="shot" src="assets/store/light-and-dark.webp" alt="Light or dark, your choice: the home screen in both looks" width="720" height="1280" loading="lazy" decoding="async"></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ LANGUAGES: one island each ============ -->
+  <section class="isles" id="languages" aria-labelledby="islesTitle">
+    <div class="wrap section-head reveal">
+      <div><p class="kicker">Languages</p><h2 id="islesTitle">Three languages, <em>three islands.</em></h2></div>
+      <p>Each course is its own painted island with a winding path. Word meanings and explanations come in English, German or Traditional Chinese.</p>
+    </div>
+    <ul class="wrap isle-grid">
+      <li class="isle reveal">
+        <img src="assets/maps/map_zh.webp" alt="The island of the Chinese course: a path past pavilions and blossom trees, Taipei 101 across the water" width="720" height="1279" loading="lazy" decoding="async">
+        <div class="isle-info">
+          <p class="isle-name" lang="zh-Hant">中文</p>
+          <h3>Mandarin Chinese</h3>
+          <p>Traditional characters as used in Taiwan, or simplified for mainland China. Pinyin or Zhuyin (<span lang="zh-Hant">注音</span>), switch any time.</p>
+          <p class="isle-count">9 chapters</p>
+        </div>
+      </li>
+      <li class="isle reveal">
+        <img src="assets/maps/map_ja.webp" alt="The island of the Japanese course: a path past a pagoda and a torii, Mount Fuji across the water" width="720" height="1279" loading="lazy" decoding="async">
+        <div class="isle-info">
+          <p class="isle-name" lang="ja">日本語</p>
+          <h3>Japanese</h3>
+          <p>Kana and kanji with rōmaji or furigana beside them. Hiragana and katakana are trained row by row.</p>
+          <p class="isle-count">9 chapters</p>
+        </div>
+      </li>
+      <li class="isle reveal">
+        <img src="assets/maps/map_ko.webp" alt="The island of the Korean course: a path past pavilions and a gate, Seoul across the water" width="720" height="1279" loading="lazy" decoding="async">
+        <div class="isle-info">
+          <p class="isle-name" lang="ko">한국어</p>
+          <h3>Korean</h3>
+          <p>Hangul taught as the little system it is: letters, blocks and sound changes, with romaja to lean on.</p>
+          <p class="isle-count">5 chapters so far</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ============ PRIVACY ============ -->
+  <section class="quiet" id="privacy" aria-labelledby="privacyTitle">
+    <div class="wrap quiet-in">
+      <div class="reveal">
+        <p class="kicker">Private by design</p>
+        <h2 id="privacyTitle">Yours, <em>and only yours.</em></h2>
+        <p>What you learn, and how often, is nobody’s business but yours.</p>
+        <p class="legal-links"><a href="privacy/">Privacy policy</a><a href="terms/">Terms of use</a></p>
+      </div>
+      <ul class="vows reveal">
+        <li><b>Works offline</b><span>the app does not even ask for internet access</span></li>
+        <li><b>No account</b><span>open it, pick a language and start</span></li>
+        <li><b>No ads, no tracking</b><span>nothing watches how you learn</span></li>
+        <li><b>Backup code</b><span>one code brings your progress to a new phone</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ NOTIFY ============ -->
+  <section class="finale" id="notify" aria-labelledby="notifyTitle">
+    <div class="wrap">
+      <div class="finale-card reveal">
+        <img class="finale-icon" src="assets/icon.webp" alt="" width="96" height="96" loading="lazy" decoding="async">
+        <h2 id="notifyTitle">Lingua opens <em>soon.</em></h2>
+        <p>We are putting the finishing touches on it.</p>
+        <button type="button" class="btn" aria-disabled="true">Notify me</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a href="../" class="logo" aria-label="Yunamii Studio — main page"><span class="logomark" aria-hidden="true"></span><span class="logo-name" aria-hidden="true"></span></a>
+    <nav class="foot-links" aria-label="Legal"><a href="../">Yunamii Studio</a><a href="privacy/">App privacy</a><a href="terms/">App terms</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a></nav>
+    <span>© 2026 Yunamii Studio</span>
+  </div>
+</footer>
+
+<div class="mobile-overlay" id="mobileOverlay" aria-hidden="true">
+  <nav class="mobile-menu" aria-label="Mobile navigation">
+    <button class="close-menu" id="closeMenu" type="button" aria-label="Close menu">✕</button>
+    <a href="#inside">Learn</a><a href="#practice">Practice</a><a href="#habit">Stay with it</a><a href="#languages">Languages</a><a href="#privacy">Privacy</a><button type="button" aria-disabled="true">Notify me</button>
+  </nav>
+</div>
+
+<script type="module" src="lingo.js"></script>
+</body>
+</html>
