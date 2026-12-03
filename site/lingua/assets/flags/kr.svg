@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-36 -24 72 48" width="900" height="600">
+  <path fill="#fff" d="M-36-24h72v48h-72z"/>
+  <!-- taegeuk, turned along the diagonal of the flag (atan 2/3) -->
+  <g transform="rotate(33.69)">
+    <circle r="12" fill="#0047a0"/>
+    <path fill="#cd2e3a" d="M-12 0a12 12 0 0 1 24 0Z"/>
+    <circle cx="-6" r="6" fill="#cd2e3a"/>
+    <circle cx="6" r="6" fill="#0047a0"/>
+  </g>
+  <!-- the four trigrams on the diagonals: geon top left, gam top right, ri bottom left, gon bottom right -->
+  <g fill="#000">
+    <path transform="rotate(213.69)" d="M18-6h2V6h-2zM21-6h2V6h-2zM24-6h2V6h-2z"/>
+    <path transform="rotate(-33.69)" d="M18-6h2v5.5h-2zM18 .5h2V6h-2zM21-6h2V6h-2zM24-6h2v5.5h-2zM24 .5h2V6h-2z"/>
+    <path transform="rotate(146.31)" d="M18-6h2V6h-2zM21-6h2v5.5h-2zM21 .5h2V6h-2zM24-6h2V6h-2z"/>
+    <path transform="rotate(33.69)" d="M18-6h2v5.5h-2zM18 .5h2V6h-2zM21-6h2v5.5h-2zM21 .5h2V6h-2zM24-6h2v5.5h-2zM24 .5h2V6h-2z"/>
+  </g>
+</svg>

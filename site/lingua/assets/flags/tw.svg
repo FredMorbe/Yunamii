@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+  <path fill="#fe0000" d="M0 0h900v600H0z"/>
+  <path fill="#000095" d="M0 0h450v300H0z"/>
+  <!-- the sun: one twelve-pointed star (every fifth of twelve points), a blue ring and the disc -->
+  <path fill="#fff" d="M225 37.5 168.75 247.5 322.5 93.75 112.5 150 322.5 206.25 168.75 52.5 225 262.5 281.25 52.5 127.5 206.25 337.5 150 127.5 93.75 281.25 247.5Z"/>
+  <circle cx="225" cy="150" r="60" fill="#000095"/>
+  <circle cx="225" cy="150" r="52.5" fill="#fff"/>
+</svg>
