@@ -13,7 +13,7 @@
 .cube-wrap { position: relative; width: min(100%, 640px); aspect-ratio: 1 / 1; }
 #cube { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: pan-y; outline-offset: -6px; }
 #cube.is-dragging { cursor: grabbing; }
-.cube-fallback { display: none; position: absolute; inset: 8% 24%; width: 52%; height: 84%; object-fit: cover; border-radius: 28px; border: 1px solid rgba(255, 255, 255, .2); box-shadow: 0 40px 80px rgba(0, 10, 20, .55); }
+.cube-fallback { display: none; position: absolute; inset: 8% 26.375%; width: 47.25%; height: 84%; object-fit: cover; border-radius: 28px; border: 1px solid rgba(255, 255, 255, .2); box-shadow: 0 40px 80px rgba(0, 10, 20, .55); }
 .hero--static .cube-fallback { display: block; }
 .hero--static #cube, .hero--static .cube-ui { display: none; }
 .cube-ui { position: relative; z-index: 3; display: grid; justify-items: center; gap: 12px; margin-top: -34px; text-align: center; }
@@ -40,9 +40,10 @@ html[data-hero] #cube, html[data-hero] .cube-ui { opacity: 1; }
 }
 .what a:hover .glyph { color: var(--sakura-2); border-color: rgba(255, 220, 233, .65); transform: rotate(-8deg) scale(1.08); }
 
-/* ---- the app: the screens are taller and narrower than the main page's ---- */
-.cm-app .phones { --pw: 216px; }
-.cm-app .phone { aspect-ratio: 540 / 1120; }
+/* ---- the app: the store graphics, plain 9 : 16 cards without a phone frame, as on the main page ---- */
+.cm-app .phones { --pw: 262px; min-height: calc(var(--pw) * 16 / 9 + 36px); }
+.cm-app .phone { aspect-ratio: 9 / 16; padding: 0; border: 0; border-radius: 20px; }
+.cm-app .phone img { border-radius: 20px; }
 .panel-visual--cm { --glow: 110, 232, 246; grid-template-rows: 1fr auto; padding: 8px 0 18px;
   background: radial-gradient(55% 50% at 50% 78%, rgba(var(--glow), .2), transparent 70%), radial-gradient(120% 90% at 50% 0%, rgba(120, 226, 240, .14), transparent 60%), #0a3248; }
 .panel-visual--collection { --glow: 255, 196, 96; }
@@ -79,7 +80,7 @@ html[data-hero] #cube, html[data-hero] .cube-ui { opacity: 1; }
   .glyph { width: 32px; height: 32px; font-size: 17px; }
 }
 @media (max-width: 899px) {
-  .cm-app .phones { --pw: 200px; }
+  .cm-app .phones { --pw: 240px; }
   .cube-wrap { width: min(100vw, 520px); justify-self: center; }
   .cube-ui { margin-top: -26px; }
   .plans-grid { grid-template-columns: 1fr; }
@@ -87,7 +88,7 @@ html[data-hero] #cube, html[data-hero] .cube-ui { opacity: 1; }
 @media (max-width: 760px) {
   .what--4 { grid-template-columns: repeat(2, 1fr); }
   .what--4 a:nth-child(3) { border-left: 0; }
-  .cm-app .phones { --pw: 166px; }
+  .cm-app .phones { --pw: 214px; }
   .plans { padding-top: 80px; }
 }
 

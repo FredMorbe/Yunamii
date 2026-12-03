@@ -134,6 +134,17 @@ h2 em, h3 em, .section-title em { font-style: italic; font-weight: 320; color: v
 .desktop-nav { display: flex; align-items: center; gap: 43px; margin-left: auto; margin-right: 43px; }
 .desktop-nav a { font-size: 14px; font-weight: 500; color: rgba(255, 255, 255, .86); transition: color .2s, transform .2s; }
 .desktop-nav a:hover { color: #85f8ff; transform: translateY(-2px); }
+/* "Apps": a native <details>, so it opens without script; ui.js closes it again */
+.nav-drop { position: relative; }
+.nav-drop summary { display: flex; align-items: center; gap: 6px; list-style: none; cursor: pointer; white-space: nowrap; font-size: 14px; font-weight: 500; color: rgba(255, 255, 255, .86); transition: color .2s; }
+.nav-drop summary::-webkit-details-marker { display: none; }
+.nav-drop summary:hover, .nav-drop[open] summary { color: #85f8ff; }
+.nav-drop summary svg { width: 11px; height: 11px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform .25s var(--ease); }
+.nav-drop[open] summary svg { transform: rotate(180deg); }
+.nav-drop-list { position: absolute; top: calc(100% + 16px); left: -18px; display: grid; gap: 2px; width: 250px; padding: 8px; border: 1px solid rgba(204, 248, 255, .45); border-radius: 18px; background: linear-gradient(160deg, #124356, #082b3b); box-shadow: 0 22px 52px rgba(0, 0, 0, .35); }
+.desktop-nav .nav-drop-list a { display: grid; gap: 2px; padding: 10px 12px; border-radius: 12px; transition: background .2s, color .2s; }
+.desktop-nav .nav-drop-list a:hover { background: rgba(204, 248, 255, .1); transform: none; }
+.nav-drop-list small { font-size: 12px; font-weight: 400; color: rgba(255, 255, 255, .62); }
 .head .pill { padding: 11px 19px; font-size: 13px; }
 .hamburger {
   display: none; align-items: center; justify-content: center; width: 46px; height: 42px; color: #fff;
@@ -242,7 +253,7 @@ html[data-hero] .hero-bg, html[data-hero] #scene { opacity: 1; }
   opacity: calc(1 - var(--a) * .2); z-index: calc(10 - var(--a)); filter: brightness(calc(1 - var(--a) * .22));
   transition: transform .9s var(--ease), opacity .6s, filter .6s;
 }
-.phone[data-o="2"], .phone[data-o="-2"], .phone[data-o="3"], .phone[data-o="-3"], .phone[data-o="4"] { opacity: 0; pointer-events: none; }
+.phone:not([data-o="0"], [data-o="1"], [data-o="-1"]) { opacity: 0; pointer-events: none; }
 .phone[data-o="0"] { cursor: default; }
 .phone img { display: block; width: 100%; height: 100%; border-radius: 28px; object-fit: cover; }
 .phones-ui { position: relative; z-index: 12; display: flex; align-items: center; gap: 12px; padding: 5px; border-radius: 44px; background: rgba(4, 28, 40, .5); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border: 1px solid var(--stroke); }
@@ -388,6 +399,9 @@ a.os-item:hover .card-arrow { transform: translate(2px, -2px); }
 .mobile-overlay.open { opacity: 1; visibility: visible; }
 .mobile-menu { position: absolute; right: 20px; top: 18px; width: min(300px, calc(100vw - 40px)); padding: 28px; border: 1px solid rgba(204, 248, 255, .45); border-radius: 24px; background: linear-gradient(160deg, #124356, #082b3b); box-shadow: 0 22px 68px rgba(0, 0, 0, .35); display: grid; gap: 15px; }
 .mobile-menu a { padding: 9px 0; border-bottom: 1px solid rgba(255, 255, 255, .1); font: 400 22px/1.2 var(--serif); }
+.menu-group { display: grid; gap: 6px; }
+.menu-label { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: rgba(255, 255, 255, .55); }
+.menu-group a { padding-left: 14px; }
 .close-menu { position: absolute; right: 16px; top: 16px; background: transparent; border: 0; color: #fff; font-size: 23px; }
 
 /* ---- scroll reveal (only when JS is on) ---- */
@@ -521,17 +535,15 @@ a.os-item:hover .card-arrow { transform: translate(2px, -2px); }
 /* ---- feature: the studio's first app, right below the hero (phone carousel + copy) ---- */
 .feature { position: relative; padding: 70px 0 20px; }
 .feature-grid { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 64px); align-items: center; }
-.feature .phones { --pw: 220px; }
-.feature .phone { aspect-ratio: 540 / 1120; }
 .feature .panel-visual--cubamii, .feature .panel-visual--lingua { min-height: clamp(520px, 44vw, 640px); }
-/* Lingua shows its store graphics: they draw their own phone, so they are plain 9 : 16 cards without a frame */
-.feature .panel-visual--lingua .phones { --pw: clamp(250px, 22vw, 296px); min-height: calc(var(--pw) * 16 / 9 + 36px); }
-.feature .panel-visual--lingua .phone { aspect-ratio: 9 / 16; padding: 0; border: 0; border-radius: 20px; }
-.feature .panel-visual--lingua .phone img { border-radius: 20px; }
-@media (max-width: 760px) { .feature .panel-visual--lingua .phones { --pw: 232px; } }
-/* Lingua, coming soon: the promo graphic across the page, above the phones */
-.lingua-banner { position: relative; z-index: 2; margin: 0 0 clamp(28px, 4vw, 52px); border-radius: clamp(18px, 2.6vw, 32px); overflow: hidden; border: 1px solid var(--stroke); box-shadow: 0 30px 70px rgba(3, 30, 46, .22); }
-.lingua-banner img { display: block; width: 100%; height: auto; }
+/* both apps show their store graphics: plain 9 : 16 cards without a phone frame */
+.feature :is(.panel-visual--cubamii, .panel-visual--lingua) .phones { --pw: clamp(250px, 22vw, 296px); min-height: calc(var(--pw) * 16 / 9 + 36px); }
+.feature :is(.panel-visual--cubamii, .panel-visual--lingua) .phone { aspect-ratio: 9 / 16; padding: 0; border: 0; border-radius: 20px; }
+.feature :is(.panel-visual--cubamii, .panel-visual--lingua) .phone img { border-radius: 20px; }
+@media (max-width: 760px) { .feature :is(.panel-visual--cubamii, .panel-visual--lingua) .phones { --pw: 232px; } }
+/* a promo graphic across the page (Cubamii; Lingua with its "coming soon" badge) */
+.cubamii-banner, .lingua-banner { position: relative; z-index: 2; margin: 0 0 clamp(28px, 4vw, 52px); border-radius: clamp(18px, 2.6vw, 32px); overflow: hidden; border: 1px solid var(--stroke); box-shadow: 0 30px 70px rgba(3, 30, 46, .22); }
+.cubamii-banner img, .lingua-banner img { display: block; width: 100%; height: auto; }
 .lingua-banner .badge { position: absolute; right: clamp(8px, 2vw, 24px); bottom: clamp(8px, 2vw, 24px); background: #0a3249; }
 .feature-copy h3 { display: flex; align-items: flex-start; gap: 14px; margin: 0 0 18px; font: 360 clamp(32px, 3.4vw, 50px)/1.08 var(--serif); letter-spacing: -.035em; }
 .feature-copy h3 .app-icon { flex: 0 0 auto; margin-top: 4px; }
@@ -548,11 +560,7 @@ a.os-item:hover .card-arrow { transform: translate(2px, -2px); }
 @media (max-width: 899px) {
   .feature { padding-top: 40px; }
   .feature-grid { grid-template-columns: minmax(0, 1fr); }
-  .feature .phones { --pw: 200px; }
-  .feature .panel-visual--cubamii { min-height: 480px; }
 }
 @media (max-width: 760px) {
-  .feature .phones { --pw: 166px; }
-  .feature .panel-visual--cubamii { min-height: 420px; }
   .feature-copy h3 { flex-direction: column; gap: 12px; }
 }

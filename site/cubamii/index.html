@@ -92,7 +92,7 @@
         <div class="hero-stage">
           <div class="cube-wrap" id="cubeWrap">
             <canvas id="cube" tabindex="0" role="img" aria-label="Interactive 3D model of a Cubamii puzzle block with its clue numbers. Drag to turn it; the arrow keys turn it too."></canvas>
-            <img class="cube-fallback" src="assets/screens/block.webp" alt="A Cubamii puzzle block with a clue number on every cube" width="540" height="1120">
+            <img class="cube-fallback" src="assets/store/read-the-numbers.webp" alt="Read the numbers: they tell you how many cubes stay in each row. A puzzle block with a clue on every cube" width="720" height="1280">
           </div>
           <div class="cube-ui">
             <button type="button" class="cube-btn" id="carve">Chisel the block</button>
@@ -143,9 +143,13 @@
     <!-- ============ THE APP ============ -->
     <section class="work shell cm-app" id="app" aria-labelledby="appTitle" style="padding-top: 110px">
       <span class="ghost-kanji" lang="ja" aria-hidden="true" data-parallax="-0.05">画面</span>
+      <figure class="cubamii-banner reveal">
+        <img src="assets/promo/block-to-garden.webp" alt="Cubamii, a 3D nonogram: a closed block of numbered cubes, the same block half carved, and the finished Japanese garden" width="1774" height="866" loading="lazy" decoding="async">
+      </figure>
+
       <div class="section-head reveal">
         <div><div class="section-kicker">A LOOK INSIDE</div><h2 class="section-title" id="appTitle">Real screens, <em>real blocks</em>.</h2></div>
-        <p class="section-note">Captured on a phone. Tap a screen or use the arrows.</p>
+        <p class="section-note">Tap a card or use the arrows.</p>
       </div>
 
       <div class="showcase reveal" data-showcase>
@@ -172,10 +176,10 @@
           <div class="panel" role="tabpanel" id="panel-puzzle" aria-labelledby="tab-puzzle" tabindex="0">
             <div class="panel-visual panel-visual--cm panel-visual--puzzle">
               <div class="phones" data-phones role="group" aria-roledescription="carousel" aria-label="Puzzle screenshots">
-                <figure class="phone" data-caption="The block · a 7×7×7 fox, every row with its clue"><img src="assets/screens/block.webp" alt="A 7×7×7 Cubamii puzzle block made of sandstone cubes, each face with a clue number, and the chisel, paint and inspect tools below" width="540" height="1120" loading="lazy" decoding="async"></figure>
-                <figure class="phone" data-caption="Inspect · tap a cube and its three rows light up"><img src="assets/screens/inspect.webp" alt="The Inspect tool: one cube is selected and the three rows through it glow" width="540" height="1120" loading="lazy" decoding="async"></figure>
-                <figure class="phone" data-caption="Peel · layers come off one by one"><img src="assets/screens/peel.webp" alt="The block with two of its seven layers peeled away" width="540" height="1120" loading="lazy" decoding="async"></figure>
-                <figure class="phone" data-caption="Chisel and paint · the fox starts to show"><img src="assets/screens/carved.webp" alt="A half-carved block with the first orange and white cubes of the fox on top" width="540" height="1120" loading="lazy" decoding="async"></figure>
+                <figure class="phone" data-caption="Read the numbers"><img src="assets/store/read-the-numbers.webp" alt="Read the numbers: they tell you how many cubes stay in each row. A puzzle block with a clue on every cube" width="720" height="1280" loading="lazy" decoding="async"></figure>
+                <figure class="phone" data-caption="One cube, three lines"><img src="assets/store/three-lines.webp" alt="One cube, three lines: a selected cube and the three lines that pass through it" width="720" height="1280" loading="lazy" decoding="async"></figure>
+                <figure class="phone" data-caption="Layer by layer"><img src="assets/store/layer-by-layer.webp" alt="Layer by layer: the same block with five and with three of its seven layers" width="720" height="1280" loading="lazy" decoding="async"></figure>
+                <figure class="phone" data-caption="Uncover the hidden figure"><img src="assets/store/hidden-figure.webp" alt="Uncover the hidden figure: the puzzle in progress beside the finished voxel fox" width="720" height="1280" loading="lazy" decoding="async"></figure>
               </div>
               <div class="phones-ui">
                 <button type="button" class="round" data-phones-prev aria-label="Previous screenshot">‹</button>
@@ -200,10 +204,10 @@
           <div class="panel" role="tabpanel" id="panel-collection" aria-labelledby="tab-collection" tabindex="0" hidden>
             <div class="panel-visual panel-visual--cm panel-visual--collection">
               <div class="phones" data-phones role="group" aria-roledescription="carousel" aria-label="Collection screenshots">
-                <figure class="phone" data-caption="Animals · from the first fox on"><img src="assets/screens/collection-animals.webp" alt="The collection of animals: a fox, a chick, a ladybug and a rabbit, each with stars and a best time" width="540" height="1120" loading="lazy" decoding="async"></figure>
-                <figure class="phone" data-caption="Landmarks · pagodas, gates, windmills"><img src="assets/screens/collection-landmarks.webp" alt="The collection of landmarks: a pagoda, a torii gate, a Dutch windmill and Stonehenge" width="540" height="1120" loading="lazy" decoding="async"></figure>
-                <figure class="phone" data-caption="Vehicles · a balloon, a tractor, a tram"><img src="assets/screens/collection-vehicles.webp" alt="The collection of vehicles: a hot air balloon, a tractor, a cable car and a double-decker bus" width="540" height="1120" loading="lazy" decoding="async"></figure>
-                <figure class="phone" data-caption="Dioramas · whole little worlds"><img src="assets/screens/collection-dioramas.webp" alt="The collection of dioramas: a Japanese garden, a pirate bay, a hillside town and a fishing village" width="540" height="1120" loading="lazy" decoding="async"></figure>
+                <figure class="phone" data-caption="Build your collection"><img src="assets/store/collection.webp" alt="Build your collection: a triceratops, a pirate ship, the Tikal temple and the Japanese garden" width="720" height="1280" loading="lazy" decoding="async"></figure>
+                <figure class="phone" data-caption="From foxes to rabbits"><img src="assets/store/animals.webp" alt="From foxes to rabbits: the animal collection with a fox, a chick, a ladybug and a rabbit" width="720" height="1280" loading="lazy" decoding="async"></figure>
+                <figure class="phone" data-caption="Landmarks in miniature"><img src="assets/store/landmarks.webp" alt="Landmarks in miniature: a pagoda, a torii gate, a Dutch windmill and Stonehenge" width="720" height="1280" loading="lazy" decoding="async"></figure>
+                <figure class="phone" data-caption="Little worlds to collect"><img src="assets/store/little-worlds.webp" alt="Little worlds to collect: the Japanese Garden, Pirate Bay, Jiufen and a Chinese fishing village" width="720" height="1280" loading="lazy" decoding="async"></figure>
               </div>
               <div class="phones-ui">
                 <button type="button" class="round" data-phones-prev aria-label="Previous screenshot">‹</button>
@@ -228,12 +232,9 @@
           <div class="panel" role="tabpanel" id="panel-models" aria-labelledby="tab-models" tabindex="0" hidden>
             <div class="panel-visual panel-visual--cm panel-visual--models">
               <div class="phones" data-phones role="group" aria-roledescription="carousel" aria-label="Solved model screenshots">
-                <figure class="phone" data-caption="Fox · the first one you meet"><img src="assets/screens/model-fox.webp" alt="The finished voxel fox, turning on a glowing ring" width="540" height="1120" loading="lazy" decoding="async"></figure>
-                <figure class="phone" data-caption="Tikal temple · a landmark"><img src="assets/screens/model-tikal.webp" alt="A voxel Maya temple with nine terraces among trees" width="540" height="1120" loading="lazy" decoding="async"></figure>
-                <figure class="phone" data-caption="Pirate ship · a vehicle"><img src="assets/screens/model-pirate.webp" alt="A voxel pirate ship with a black flag" width="540" height="1120" loading="lazy" decoding="async"></figure>
-                <figure class="phone" data-caption="Japanese garden · a diorama"><img src="assets/screens/model-garden.webp" alt="A voxel Japanese garden with a cherry tree, a stone lantern and a red bridge over a koi pond" width="540" height="1120" loading="lazy" decoding="async"></figure>
-                <figure class="phone" data-caption="Fairy-tale castle · a diorama"><img src="assets/screens/model-castle.webp" alt="A voxel fairy-tale castle with blue and rose towers and a swan lake" width="540" height="1120" loading="lazy" decoding="async"></figure>
-                <figure class="phone" data-caption="Lighthouse · a diorama"><img src="assets/screens/model-lighthouse.webp" alt="A red and white voxel lighthouse on a cliff with a small boat" width="540" height="1120" loading="lazy" decoding="async"></figure>
+                <figure class="phone" data-caption="What’s inside the block?"><img src="assets/store/whats-inside.webp" alt="What’s inside the block? Discover the 3D nonogram: a voxel fox on a ring" width="720" height="1280" loading="lazy" decoding="async"></figure>
+                <figure class="phone" data-caption="A garden made of cubes"><img src="assets/store/garden.webp" alt="A garden made of cubes: the voxel Japanese Garden with cherry blossoms, a koi pond and a red bridge" width="720" height="1280" loading="lazy" decoding="async"></figure>
+                <figure class="phone" data-caption="Daily and weekly puzzles"><img src="assets/store/next-puzzle.webp" alt="Your next puzzle awaits: a daily puzzle and a weekly challenge" width="720" height="1280" loading="lazy" decoding="async"></figure>
               </div>
               <div class="phones-ui">
                 <button type="button" class="round" data-phones-prev aria-label="Previous screenshot">‹</button>

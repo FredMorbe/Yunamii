@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Yunamii Studio — Calm games, focused tools</title>
-  <meta name="description" content="Yunamii Studio is a small software studio making games, learning apps and useful digital products. Our first app, Cubamii, is a 3D puzzle for Android.">
+  <meta name="description" content="Yunamii Studio is a small software studio making mobile and desktop apps: games, language learning and useful tools. Our first app, Cubamii, is a 3D puzzle for Android.">
   <meta name="theme-color" content="#0a3b52">
   <meta property="og:title" content="Yunamii Studio — Calm games, focused tools">
-  <meta property="og:description" content="A small software studio making games, learning apps and useful digital products. Our first app, Cubamii, is a 3D puzzle for Android.">
+  <meta property="og:description" content="A small software studio making mobile and desktop apps: games, language learning and useful tools. Our first app, Cubamii, is a 3D puzzle for Android.">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <!-- Everything the first screen needs is announced up front, so that it is fetched in parallel instead of
@@ -75,7 +75,15 @@
     <div class="shell head-in">
       <a href="#top" class="logo" aria-label="Yunamii Studio — home"><span class="logomark" aria-hidden="true"></span><span class="logo-name" aria-hidden="true"></span></a>
       <nav class="desktop-nav" aria-label="Main navigation">
-        <a href="#cubamii">Cubamii</a><a href="#katsumii">Katsumii</a><a href="#lingua">Lingua</a><a href="#open-source">Open Source</a><a href="#process">Approach</a><a href="#about">About</a>
+        <details class="nav-drop">
+          <summary>Apps <svg viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></summary>
+          <div class="nav-drop-list">
+            <a href="cubamii/">Cubamii<small>Mobile · 3D nonogram puzzle</small></a>
+            <a href="https://katsumii.com" target="_blank" rel="noopener"><span>Katsumii <span aria-hidden="true">↗</span></span><small>Desktop · Trading journal</small></a>
+            <a href="lingua/">Yunamii Lingua<small>Mobile · Learning, coming soon</small></a>
+          </div>
+        </details>
+        <a href="#open-source">Open Source</a><a href="#process">Approach</a><a href="#about">About</a>
       </nav>
       <div class="head-actions"><a href="impressum.html#kontakt" class="pill">Contact <span aria-hidden="true">↗</span></a></div>
       <button type="button" class="hamburger" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileOverlay"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" fill="none"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
@@ -99,12 +107,12 @@
     <section class="hero" id="hero" aria-labelledby="heroTitle">
       <canvas class="hero-bg" id="bg" aria-hidden="true"></canvas>
       <canvas class="hero-bg" id="bg-fx" aria-hidden="true"></canvas>
-      <span class="hero-vert" aria-hidden="true">Yunamii Studio — Games · Learning · Products</span>
+      <span class="hero-vert" aria-hidden="true">Yunamii Studio — Games · Learning · Tools</span>
       <div class="hero-inner">
         <div class="hero-copy">
           <div class="eyebrow"><span class="hanko hanko--sm stamp" lang="ja" aria-hidden="true">ゆ</span>SOFTWARE STUDIO</div>
           <h1 id="heroTitle"><span>Calm games,</span><span><em>focused tools.</em></span></h1>
-          <p>A small studio making games, learning apps and useful tools with care. Our first game, Cubamii, is out now for Android.</p>
+          <p>A small studio making mobile and desktop apps with care: games, language learning and useful tools. Our first game, Cubamii, is out now for Android.</p>
           <div class="hero-buttons"><a href="https://play.google.com/store/apps/details?id=com.cubamii.game" class="pill magnetic play-pill" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 2.6c-.3.2-.5.6-.5 1.1v16.6c0 .5.2.9.5 1.1l9.4-9.4L4.5 2.6zm10.9 8.2 2.8-2.8L6.2 1.4l9.2 9.4zm0 2.4-9.2 9.4 12-6.6-2.8-2.8zm3.9-3.4-3 3 3 3 3.1-1.7c.9-.5.9-1.9 0-2.4l-3.1-1.9z"/></svg>Get Cubamii <span aria-hidden="true">↗</span></a><a href="#cubamii" class="outline">Meet Cubamii</a></div>
         </div>
         <div class="hero-stage">
@@ -123,14 +131,21 @@
         <p class="section-note">Out now on Google Play, free to play.</p>
       </div>
 
+      <figure class="cubamii-banner reveal">
+        <img src="cubamii/assets/promo/chisel-fox.webp" alt="Cubamii, a 3D nonogram: a chisel carves a voxel fox out of a block of numbered cubes" width="1774" height="866" loading="lazy" decoding="async">
+      </figure>
+
       <div class="feature-grid reveal" data-showcase>
         <div class="panel-visual panel-visual--cubamii">
           <div class="phones" data-phones role="group" aria-roledescription="carousel" aria-label="Cubamii screenshots">
-          <figure class="phone" data-caption="Puzzle · a 7×7×7 fox waiting to be carved"><img src="cubamii/assets/screens/block.webp" alt="A 7×7×7 Cubamii puzzle block made of sandstone cubes, each face with a clue number, and the chisel, paint and inspect tools below" width="540" height="1120" loading="lazy" decoding="async"></figure>
-          <figure class="phone" data-caption="Fox · the finished model"><img src="cubamii/assets/screens/model-fox.webp" alt="The finished voxel fox, turning on a glowing ring" width="540" height="1120" loading="lazy" decoding="async"></figure>
-          <figure class="phone" data-caption="Tikal temple · a landmark"><img src="cubamii/assets/screens/model-tikal.webp" alt="A voxel Maya temple with nine terraces among trees" width="540" height="1120" loading="lazy" decoding="async"></figure>
-          <figure class="phone" data-caption="Fairy-tale castle · a diorama"><img src="cubamii/assets/screens/model-castle.webp" alt="A voxel fairy-tale castle with blue and rose towers and a swan lake" width="540" height="1120" loading="lazy" decoding="async"></figure>
-          <figure class="phone" data-caption="Japanese garden · a diorama"><img src="cubamii/assets/screens/model-garden.webp" alt="A voxel Japanese garden with a cherry tree, a stone lantern and a red bridge over a koi pond" width="540" height="1120" loading="lazy" decoding="async"></figure>
+          <figure class="phone" data-caption="What’s inside the block?"><img src="cubamii/assets/store/whats-inside.webp" alt="What’s inside the block? Discover the 3D nonogram: a voxel fox on a ring" width="720" height="1280" loading="lazy" decoding="async"></figure>
+          <figure class="phone" data-caption="Read the numbers"><img src="cubamii/assets/store/read-the-numbers.webp" alt="Read the numbers: they tell you how many cubes stay in each row. A puzzle block with a clue on every cube" width="720" height="1280" loading="lazy" decoding="async"></figure>
+          <figure class="phone" data-caption="One cube, three lines"><img src="cubamii/assets/store/three-lines.webp" alt="One cube, three lines: a selected cube and the three lines that pass through it" width="720" height="1280" loading="lazy" decoding="async"></figure>
+          <figure class="phone" data-caption="Layer by layer"><img src="cubamii/assets/store/layer-by-layer.webp" alt="Layer by layer: the same block with five and with three of its seven layers" width="720" height="1280" loading="lazy" decoding="async"></figure>
+          <figure class="phone" data-caption="Uncover the hidden figure"><img src="cubamii/assets/store/hidden-figure.webp" alt="Uncover the hidden figure: the puzzle in progress beside the finished voxel fox" width="720" height="1280" loading="lazy" decoding="async"></figure>
+          <figure class="phone" data-caption="Build your collection"><img src="cubamii/assets/store/collection.webp" alt="Build your collection: a triceratops, a pirate ship, the Tikal temple and the Japanese garden" width="720" height="1280" loading="lazy" decoding="async"></figure>
+          <figure class="phone" data-caption="A garden made of cubes"><img src="cubamii/assets/store/garden.webp" alt="A garden made of cubes: the voxel Japanese Garden with cherry blossoms, a koi pond and a red bridge" width="720" height="1280" loading="lazy" decoding="async"></figure>
+          <figure class="phone" data-caption="Daily and weekly puzzles"><img src="cubamii/assets/store/next-puzzle.webp" alt="Your next puzzle awaits: a daily puzzle and a weekly challenge" width="720" height="1280" loading="lazy" decoding="async"></figure>
           </div>
           <div class="phones-ui">
             <button type="button" class="round" data-phones-prev aria-label="Previous screenshot">‹</button>
@@ -375,7 +390,13 @@
 <div class="mobile-overlay" id="mobileOverlay" aria-hidden="true">
   <nav class="mobile-menu" aria-label="Mobile navigation">
     <button class="close-menu" id="closeMenu" type="button" aria-label="Close menu">✕</button>
-    <a href="#cubamii">Cubamii</a><a href="#katsumii">Katsumii</a><a href="#lingua">Lingua</a><a href="#open-source">Open Source</a><a href="#process">Approach</a><a href="#about">About</a><a href="impressum.html#kontakt">Contact</a>
+    <div class="menu-group" role="group" aria-labelledby="menuApps">
+      <span class="menu-label" id="menuApps">Apps</span>
+      <a href="cubamii/">Cubamii</a>
+      <a href="https://katsumii.com" target="_blank" rel="noopener">Katsumii <span aria-hidden="true">↗</span></a>
+      <a href="lingua/">Yunamii Lingua</a>
+    </div>
+    <a href="#open-source">Open Source</a><a href="#process">Approach</a><a href="#about">About</a><a href="impressum.html#kontakt">Contact</a>
   </nav>
 </div>
 

@@ -3,6 +3,7 @@
 
 export function initUI({ reduceMotion, petals }) {
   menu();
+  dropdowns();
   header();
   reveal(reduceMotion);
   sectionIndex();
@@ -29,6 +30,22 @@ function menu() {
   document.getElementById('closeMenu').addEventListener('click', () => set(false));
   overlay.addEventListener('click', (e) => { if (e.target === overlay || e.target.closest('a')) set(false); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') set(false); });
+}
+
+// navigation dropdowns close on Escape, on a press or focus outside and after a link was chosen
+function dropdowns() {
+  document.querySelectorAll('.nav-drop').forEach((drop) => {
+    const close = () => { drop.open = false; };
+    const outside = (e) => { if (!drop.contains(e.target)) close(); };
+    document.addEventListener('pointerdown', outside);
+    document.addEventListener('focusin', outside);
+    drop.addEventListener('click', (e) => { if (e.target.closest('a')) close(); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape' || !drop.open) return;
+      if (drop.contains(document.activeElement)) drop.querySelector('summary').focus();
+      close();
+    });
+  });
 }
 
 // header turns into a frosted bar once the page has moved

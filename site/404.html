@@ -48,7 +48,15 @@
     <div class="shell head-in">
       <a href="/" class="logo" aria-label="Yunamii Studio — home"><span class="logomark" aria-hidden="true"></span><span class="logo-name" aria-hidden="true"></span></a>
       <nav class="desktop-nav" aria-label="Main navigation">
-        <a href="/#cubamii">Cubamii</a><a href="/#katsumii">Katsumii</a><a href="/#open-source">Open Source</a><a href="/#process">Approach</a><a href="/#about">About</a>
+        <details class="nav-drop">
+          <summary>Apps <svg viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></summary>
+          <div class="nav-drop-list">
+            <a href="/cubamii/">Cubamii<small>Mobile · 3D nonogram puzzle</small></a>
+            <a href="https://katsumii.com" target="_blank" rel="noopener"><span>Katsumii <span aria-hidden="true">↗</span></span><small>Desktop · Trading journal</small></a>
+            <a href="/lingua/">Yunamii Lingua<small>Mobile · Learning, coming soon</small></a>
+          </div>
+        </details>
+        <a href="/#open-source">Open Source</a><a href="/#process">Approach</a><a href="/#about">About</a>
       </nav>
       <div class="head-actions"><a href="/impressum.html#kontakt" class="pill">Contact <span aria-hidden="true">↗</span></a></div>
       <button type="button" class="hamburger" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileOverlay"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" fill="none"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
@@ -103,7 +111,13 @@
 <div class="mobile-overlay" id="mobileOverlay" aria-hidden="true">
   <nav class="mobile-menu" aria-label="Mobile navigation">
     <button class="close-menu" id="closeMenu" type="button" aria-label="Close menu">✕</button>
-    <a href="/#cubamii">Cubamii</a><a href="/#katsumii">Katsumii</a><a href="/#open-source">Open Source</a><a href="/#process">Approach</a><a href="/#about">About</a><a href="/impressum.html#kontakt">Contact</a>
+    <div class="menu-group" role="group" aria-labelledby="menuApps">
+      <span class="menu-label" id="menuApps">Apps</span>
+      <a href="/cubamii/">Cubamii</a>
+      <a href="https://katsumii.com" target="_blank" rel="noopener">Katsumii <span aria-hidden="true">↗</span></a>
+      <a href="/lingua/">Yunamii Lingua</a>
+    </div>
+    <a href="/#open-source">Open Source</a><a href="/#process">Approach</a><a href="/#about">About</a><a href="/impressum.html#kontakt">Contact</a>
   </nav>
 </div>
 
