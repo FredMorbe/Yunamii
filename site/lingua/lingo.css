@@ -101,8 +101,9 @@ h1 em { background: linear-gradient(transparent 66%, var(--sakura-soft) 66% 92%,
 /* the word card */
 .try { display: grid; justify-items: center; gap: 22px; }
 .langs { display: flex; gap: 4px; padding: 6px; border-radius: 999px; background: #fff; box-shadow: 0 5px 0 var(--lip); }
-.lang { display: grid; grid-template-columns: auto auto; justify-content: center; justify-items: start; align-items: center; column-gap: 10px; min-width: 100px; min-height: 52px; padding: 5px 18px 6px 14px; border: 0; border-radius: 999px; background: transparent; line-height: 1.2; transition: background .25s, color .25s; }
-.lang .flag { grid-row: 1 / 3; }
+.lang { display: grid; grid-template-columns: auto auto; justify-content: center; justify-items: start; align-items: center; column-gap: 8px; min-width: 100px; min-height: 52px; padding: 5px 14px 6px 12px; border: 0; border-radius: 999px; background: transparent; line-height: 1.2; transition: background .25s, color .25s; }
+.lang .flag, .lang .flags { grid-row: 1 / 3; }
+.flags { display: flex; align-items: center; gap: 6px; } /* Chinese shows two: Taiwan and China */
 .flag { width: 30px; border-radius: 4px; box-shadow: 0 0 0 1px rgba(18, 56, 60, .18); } /* the outline keeps the white flags off the white */
 .lang span { font-size: 19px; }
 .lang small { font-size: 11px; font-weight: 700; color: var(--ink2); }
@@ -199,7 +200,7 @@ h1 em { background: linear-gradient(transparent 66%, var(--sakura-soft) 66% 92%,
 .isle > img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 55%; }
 .isle-info { display: flex; flex: 1; flex-direction: column; padding: 20px 24px 22px; }
 .isle-name { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0; font-size: 34px; line-height: 1.3; color: var(--aqua-ink); }
-.isle-name .flag { width: 46px; border-radius: 6px; }
+.isle-name .flag { width: 40px; border-radius: 6px; }
 .isle-info h3 { margin-bottom: 8px; }
 .isle-info p:not(.isle-name):not(.isle-count) { margin-bottom: 14px; font-size: 15px; line-height: 1.55; color: var(--ink2); }
 .isle-count { margin: auto 0 0; font-size: 14px; font-weight: 900; color: var(--sakura-ink); }
@@ -288,7 +289,8 @@ h1 em { background: linear-gradient(transparent 66%, var(--sakura-soft) 66% 92%,
   .peek { display: none; }
   .sun { right: 0; width: 200px; }
   .lang { grid-template-columns: auto; justify-items: center; min-width: 90px; padding: 8px 10px 6px; border-radius: 26px; }
-  .lang .flag { grid-row: auto; margin-bottom: 4px; }
+  .lang .flag, .lang .flags { grid-row: auto; }
+  .lang .flag { margin-bottom: 4px; }
   .langs { border-radius: 32px; }
   .pick { width: 54px; height: 54px; border-radius: 17px; }
   .picks { gap: 10px; }

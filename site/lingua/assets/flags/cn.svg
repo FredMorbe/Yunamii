@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20" width="900" height="600">
+  <path fill="#de2910" d="M0 0h30v20H0z"/>
+  <!-- one star of radius 1, pointing up; the four small ones each turn a point towards the large one -->
+  <defs><path id="star" d="M0-1 .588.809-.951-.309H.951L-.588.809Z"/></defs>
+  <g fill="#ffde00">
+    <use href="#star" transform="translate(5 5) scale(3)"/>
+    <use href="#star" transform="translate(10 2) rotate(239.04)"/>
+    <use href="#star" transform="translate(12 4) rotate(261.87)"/>
+    <use href="#star" transform="translate(12 7) rotate(-74.05)"/>
+    <use href="#star" transform="translate(10 9) rotate(-51.34)"/>
+  </g>
+</svg>
