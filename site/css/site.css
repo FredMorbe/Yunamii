@@ -317,7 +317,7 @@ a.os-item:hover .card-arrow { transform: translate(2px, -2px); }
 .process p { font-size: 16px; color: #e2f5fa; line-height: 1.65; max-width: 36ch; margin: 0; }
 .process .step-detail { min-height: 7em; margin-top: 30px; padding-left: 18px; border-left: 2px solid var(--shu); color: var(--washi); font: italic 330 19px/1.55 var(--serif); transition: opacity .35s; }
 .step-detail.is-swapping { opacity: 0; }
-.steps { --p: 0; list-style: none; margin: 0; padding: 8px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); position: relative; }
+.steps { --p: 0; list-style: none; margin: 0; padding: 8px 0 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); position: relative; }
 .step { --b: 0; --hv: 1; position: relative; text-align: center; }
 .step.is-on { --b: 1; }
 .step-btn { display: grid; justify-items: center; gap: 4px; width: 100%; padding: 0 6px 10px; background: none; border: 0; color: inherit; text-align: inherit; }
@@ -337,7 +337,7 @@ a.os-item:hover .card-arrow { transform: translate(2px, -2px); }
 .step small { display: block; font-size: 13px; color: var(--muted); max-width: 150px; margin: 2px auto 0; }
 .step.is-active strong { color: var(--sakura-2); }
 .step.is-active .step-ja { color: var(--shu); }
-.vine { position: absolute; left: 12.5%; right: 12.5%; top: 50px; height: 2px; list-style: none; pointer-events: none; }
+.vine { position: absolute; left: 10%; right: 10%; top: 50px; height: 2px; list-style: none; pointer-events: none; }
 .vine-track, .vine-fill { position: absolute; inset: 0; border-radius: 2px; }
 .vine-track { background: rgba(195, 248, 255, .2); }
 .vine-fill { background: linear-gradient(90deg, rgba(195, 248, 255, .5), #71ecf6); box-shadow: 0 0 14px #9af1f8; transform: scaleX(var(--p)); transform-origin: left; }
