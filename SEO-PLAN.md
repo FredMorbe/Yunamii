@@ -81,12 +81,21 @@ Realistische Einschätzung: Der Kopfbegriff „nonogram" ist hart umkämpft (Pla
 - Bing: Site per Import aus der Search Console angelegt, Sitemap selbst eingereicht (Status „Processing“). IndexNow nicht aktiviert.
 - Impressum ist bereits ausgefüllt (Punkt 3 erledigt); der Kontakt-Button auf der Startseite verweist auf `impressum.html#kontakt`, der TODO-Kommentar dort ist offen.
 - Play (Cubamii): „nonogram“ steht schon in Titel, Kurz- und Langbeschreibung. Website-Feld von `https://yunamii.com` auf `https://yunamii.com/cubamii/` geändert (sofort veröffentlicht, Google nennt bis zu 1 Stunde bis zur Anzeige).
-- Offen: PageSpeed-Baseline (API-Kontingent war erschöpft), IndexNow, Prüfung der Indexierung nach 3–5 Tagen.
+- Offen: IndexNow, Prüfung der Indexierung nach 3–5 Tagen.
+- **Baseline (6. Dez 2026, Laborwerte im Browser-Pane, ungedrosselt, kein PageSpeed-Score):** PageSpeed-API lieferte weiter 429, die Weboberfläche pagespeed.web.dev hing ohne Ergebnis. Gemessen wurde stattdessen per Performance-API der echten Seiten:
+
+| Seite | TTFB | Load | Anfragen | Übertragen | CLS | LCP-Element |
+|---|---|---|---|---|---|---|
+| `/` | 148 ms | 1,0 s | 43 | 730 KB | 0,068 | dekoratives `ghost-kanji` (Text) |
+| `/cubamii/` | 254 ms | 1,4 s | 32 | 674 KB | 0 | Hero-Absatz (Text) |
+| `/lingua/` | 157 ms | 1,2 s | 30 | 907 KB | 0 | Hero-Absatz (Text) |
+
+  Auf `/` stehen 22 `preload`-Links; größtes Bild `hero/tree.webp` mit 319 KB. LCP-/FCP-Zeiten (alle drei um 2,5–3,0 s, obwohl Load schon bei 1,0–1,4 s feuert) sind **nicht belastbar**: das ausgeblendete Pane malt nur verzögert. Echte Werte kommen aus der Search Console (Core Web Vitals) sobald genug Felddaten da sind, oder aus PageSpeed Insights, wenn das Kontingent zurück ist. Ergebnis der Messung: kein Hinweis auf ein konkretes Problem, daher **keine Performance-Änderung**; zu beobachten sind die Preloads auf `/` und CLS 0,068 (unter der Grenze von 0,1).
 
 ### Phase 1 — On-Page und Technik (Woche 2–4)
 Alles klein und ohne Redesign, im Stil der bestehenden Seiten.
 
-**Stand 6. Dez 2026 (umgesetzt, lokal geprüft, noch nicht committet/deployt):**
+**Stand 6. Dez 2026 (umgesetzt, geprüft, committet `a27c292`, deployt):**
 - Titel/Descriptions für Start, Cubamii und Lingua neu (Lingua nennt "iOS and Android").
 - Cubamii: Abschnitt "Good to know" (`#faq`) mit Faktenblock und 9 FAQ (nur Aussagen, die schon auf der Seite stehen), Link "FAQ" in Menü.
 - JSON-LD: Cubamii um Screenshots, Sprachen, Funktionen, Download-URL erweitert + BreadcrumbList; Start um Cubamii und Katsumii ergänzt; Lingua BreadcrumbList. Kein `sameAs`/`contactPoint`: es gibt noch keine verifizierten Profil-URLs und keine öffentliche Kontaktadresse (siehe Phase 0).
@@ -119,7 +128,7 @@ Alles klein und ohne Redesign, im Stil der bestehenden Seiten.
 
 ### Phase 2 — Inhalte (Monat 2–3)
 
-**Stand 6. Dez 2026 (umgesetzt, lokal geprüft, noch nicht committet/deployt):** Hub `/guides/` und fünf Artikel: Cubamii (3D-Nonogramm lösen mit Rechenbeispiel, Was ist ein Nonogramm), Lingua (Hangul, japanische Schriften, Mandarin-Töne), dazu `/press/`. Die Cubamii-Regeln stammen aus der In-App-Legende und dem Tutorial der App; die Lingua-Artikel behaupten über die App nur, was ihre Seite sagt. Verlinkt aus den Footern von Start, Cubamii, Lingua und aus zwei FAQ-Antworten. Der Katsumii-Artikel entfällt: Katsumii bleibt auf katsumii.com (Entscheidung Abschnitt 7), ein Journal-Ratgeber gehört dorthin.
+**Stand 6. Dez 2026 (umgesetzt, geprüft, committet `3a88f11`, deployt, Seiten live):** Hub `/guides/` und fünf Artikel: Cubamii (3D-Nonogramm lösen mit Rechenbeispiel, Was ist ein Nonogramm), Lingua (Hangul, japanische Schriften, Mandarin-Töne), dazu `/press/`. Die Cubamii-Regeln stammen aus der In-App-Legende und dem Tutorial der App; die Lingua-Artikel behaupten über die App nur, was ihre Seite sagt. Verlinkt aus den Footern von Start, Cubamii, Lingua und aus zwei FAQ-Antworten. Der Katsumii-Artikel entfällt: Katsumii bleibt auf katsumii.com (Entscheidung Abschnitt 7), ein Journal-Ratgeber gehört dorthin.
 Offen: Nutzungshinweis für Bilder auf `/press/` bestätigen, Presse-Kontaktadresse, Lingua-Artikel haben noch keine Store-Links (kommen zum Release).
 Neuer Ordner, z. B. `/guides/` — handgeschriebene statische Seiten im Site-Design. **Wenige, gute** Seiten statt Masse:
 
@@ -136,6 +145,7 @@ Regeln: eigenes Wissen/echte Beispiele aus den Apps (kein generischer KI-Text, d
 **Presse-/Mediaseite** `/press/`: Kurzbeschreibung, Fakten, Logo, Icons, Screenshots zum Download. Erleichtert Berichte und korrekte Zitate.
 
 ### Phase 3 — Entität und Backlinks (laufend ab Monat 2)
+Entwürfe (Community-Vorstellung, Verzeichnis-Kurztext, Blog-Mail, Videoskript, Bewertungshinweis) in [SEO-OUTREACH.md](SEO-OUTREACH.md). Nichts davon ist veröffentlicht oder abgeschickt.
 - **Cubamii**: Release-Meldungen in Nonogram-/Logikrätsel-Communities (z. B. passende Subreddits, nach deren Regeln), itch.io/IndieDB-Eintrag, Android-Spiele-Verzeichnisse, mobile Spiele-Blogs. Persönlich anschreiben, kein Linkkauf, kein Massenversand.
 - **Lingua**: Lernforen/-communities zu Japanisch/Koreanisch/Mandarin, nach Release; vorher Warteliste (die „Notify me"-Buttons haben noch keine Funktion — Voraussetzung für jede Kampagne).
 - **Katsumii**: eigene Strategie auf katsumii.com (Trading-Journal-Communities, Verzeichnisse).
@@ -178,7 +188,7 @@ Analytics: entschieden ist Search Console ohne weiteres Tracking, die Datenschut
 
 ## 8. Nicht geprüft / Annahmen
 - Indexierungsstatus und Rankings: nicht belegbar ohne Search Console. Das verwendete Suchwerkzeug ist US-only und kein Google-Index.
-- Core Web Vitals: PageSpeed-API lieferte HTTP 429 (Tageskontingent), also keine Messwerte.
+- Core Web Vitals: PageSpeed-API lieferte HTTP 429, die Weboberfläche hing. Es gibt nur ungedrosselte Laborwerte aus dem Browser-Pane (Phase 0, Stand), keine Felddaten und keinen Score; LCP-/FCP-Zeiten daraus sind nicht belastbar.
 - katsumii.com und der Play-Eintrag wurden nicht geprüft.
 - Wettbewerbsangaben stammen aus einer einzelnen Suche und sind Stichproben, keine Marktanalyse.
 - Statements zu Bing/ChatGPT beruhen auf allgemeiner Berichterstattung, nicht auf Primärquelle.
