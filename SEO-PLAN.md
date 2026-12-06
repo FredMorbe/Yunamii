@@ -98,7 +98,7 @@ Alles klein und ohne Redesign, im Stil der bestehenden Seiten.
 **Stand 6. Dez 2026 (umgesetzt, geprüft, committet `a27c292`, deployt):**
 - Titel/Descriptions für Start, Cubamii und Lingua neu (Lingua nennt "iOS and Android").
 - Cubamii: Abschnitt "Good to know" (`#faq`) mit Faktenblock und 9 FAQ (nur Aussagen, die schon auf der Seite stehen), Link "FAQ" in Menü.
-- JSON-LD: Cubamii um Screenshots, Sprachen, Funktionen, Download-URL erweitert + BreadcrumbList; Start um Cubamii und Katsumii ergänzt; Lingua BreadcrumbList. Kein `sameAs`/`contactPoint`: es gibt noch keine verifizierten Profil-URLs und keine öffentliche Kontaktadresse (siehe Phase 0).
+- JSON-LD: Cubamii um Screenshots, Sprachen, Funktionen, Download-URL erweitert + BreadcrumbList; Start um Cubamii und Katsumii ergänzt; Lingua BreadcrumbList. Zunächst kein `sameAs`/`contactPoint`; `sameAs` mit dem GitHub-Profil kam am 6. Dez 2026 dazu (Phase 3), `contactPoint` bleibt offen.
 - Internes Linking: Footer von Start, Cubamii, Lingua verlinken die jeweils anderen Produkte.
 - `tools/build-sitemap.py` erzeugt die Sitemap mit `lastmod`. **Nach dem Commit erneut ausführen**, sonst tragen die geänderten Seiten noch das alte Datum.
 - Nicht gemacht: Performance-Änderungen (erst nach Messung), Faktenblock auf Start und Lingua (Lingua erst nach Release-Fakten).
@@ -129,7 +129,7 @@ Alles klein und ohne Redesign, im Stil der bestehenden Seiten.
 ### Phase 2 — Inhalte (Monat 2–3)
 
 **Stand 6. Dez 2026 (umgesetzt, geprüft, committet `3a88f11`, deployt, Seiten live):** Hub `/guides/` und fünf Artikel: Cubamii (3D-Nonogramm lösen mit Rechenbeispiel, Was ist ein Nonogramm), Lingua (Hangul, japanische Schriften, Mandarin-Töne), dazu `/press/`. Die Cubamii-Regeln stammen aus der In-App-Legende und dem Tutorial der App; die Lingua-Artikel behaupten über die App nur, was ihre Seite sagt. Verlinkt aus den Footern von Start, Cubamii, Lingua und aus zwei FAQ-Antworten. Der Katsumii-Artikel entfällt: Katsumii bleibt auf katsumii.com (Entscheidung Abschnitt 7), ein Journal-Ratgeber gehört dorthin.
-Offen: Nutzungshinweis für Bilder auf `/press/` bestätigen, Presse-Kontaktadresse, Lingua-Artikel haben noch keine Store-Links (kommen zum Release).
+Offen: Nutzungshinweis für Bilder auf `/press/` bestätigen, Lingua-Artikel haben noch keine Store-Links (kommen zum Release). Presse-Kontakt: entschieden, `/press/` nennt `yunamii_dev@outlook.com` (6. Dez 2026).
 Neuer Ordner, z. B. `/guides/` — handgeschriebene statische Seiten im Site-Design. **Wenige, gute** Seiten statt Masse:
 
 | Seite | Ziel-Suchabsicht | Verlinkt auf |
@@ -147,7 +147,7 @@ Regeln: eigenes Wissen/echte Beispiele aus den Apps (kein generischer KI-Text, d
 ### Phase 3 — Entität und Backlinks (laufend ab Monat 2)
 Entwürfe (Community-Vorstellung, Verzeichnis-Kurztext, Blog-Mail, Videoskript, Bewertungshinweis) in [SEO-OUTREACH.md](SEO-OUTREACH.md). Nichts davon ist veröffentlicht oder abgeschickt.
 - **Cubamii**: Release-Meldungen in Nonogram-/Logikrätsel-Communities (z. B. passende Subreddits, nach deren Regeln), itch.io/IndieDB-Eintrag, Android-Spiele-Verzeichnisse, mobile Spiele-Blogs. Persönlich anschreiben, kein Linkkauf, kein Massenversand.
-- **Lingua**: Lernforen/-communities zu Japanisch/Koreanisch/Mandarin, nach Release; vorher Warteliste (die „Notify me"-Buttons haben noch keine Funktion — Voraussetzung für jede Kampagne).
+- **Lingua**: Lernforen/-communities zu Japanisch/Koreanisch/Mandarin, nach Release. Keine Warteliste: die inaktiven „Notify me"-Buttons wurden am 6. Dez 2026 von der Lingua-Seite entfernt (Entscheidung), die Seite kündigt nur „Coming soon" an.
 - **Katsumii**: eigene Strategie auf katsumii.com (Trading-Journal-Communities, Verzeichnisse).
 - **YouTube**: Kurzvideo „Cubamii in 30 Sekunden" und Lingua-Demo; Videos erscheinen in Suche und AI-Antworten, YouTube-Kanal ist zusätzliches `sameAs`.
 - **Google Play**: Bewertungen aktiv, aber ehrlich einsammeln (In-App-Hinweis nach Erfolgserlebnis, keine Prämien für Bewertungen). Später daraus `aggregateRating`.
@@ -181,7 +181,7 @@ Analytics: entschieden ist Search Console ohne weiteres Tracking, die Datenschut
 3. **Analytics**: nur Search Console (und Bing Webmaster Tools). Kein weiteres Tracking, `datenschutz.html` bleibt unverändert.
 4. **Cloudflare-Proxy**: vorerst nein. `/lingo/` bleibt JS-/Meta-Weiterleitung. Neu bewerten, wenn die Messung in Phase 0 Header- oder Cache-Probleme zeigt.
 5. **Lingua-Zeitplan**: Release Anfang 2027 auf **iOS und Android** (genaues Datum und Store-Links offen). Folgen:
-   - Jetzt (Dez 2026): Seite als "Coming soon" indexierbar halten, Beschreibung um "iOS and Android" ergänzen, Warteliste funktionsfähig machen ("Notify me" hat noch keine Funktion). Kein App-Markup und keine Store-Links, solange es keine Store-Seiten gibt.
+   - Jetzt (Dez 2026): Seite als "Coming soon" indexierbar halten, Beschreibung um "iOS and Android" ergänzen; keine Warteliste, die "Notify me"-Buttons sind entfernt (Entscheidung 6. Dez 2026). Kein App-Markup und keine Store-Links, solange es keine Store-Seiten gibt.
    - 4–6 Wochen vor Release: Ratgeberseiten für Lingua (Hangul, Hiragana, Mandarin-Töne) veröffentlichen, damit sie bis zum Start indexiert sind; Presseseite mit Lingua-Assets.
    - Zum Release: `MobileApplication`-Markup (`operatingSystem: "Android, iOS"`), App-Store- und Play-Links, Titel auf Store-Variante umstellen, Sitemap-`lastmod` aktualisieren, Search-Console-Indexierung anstoßen, Store-Listings mit der Site verlinken.
    - Datenschutz-Aussage "offline, no account, no ads" vor dem Release gegen den Store-Build prüfen (steht auch in der README).

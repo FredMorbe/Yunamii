@@ -61,7 +61,7 @@ Konsistenz: überall derselbe Name („Cubamii“), dieselbe Kurzbeschreibung un
 >
 > <Name>, <Studio>
 
-Nur an Adressen senden, die du wegen konkreter Artikel ausgesucht hast. Pro Person eine Mail, keine Serienmail. Die Mail-Adresse (Absender) ist die offene Entscheidung zum Presse-Kontakt.
+Nur an Adressen senden, die du wegen konkreter Artikel ausgesucht hast. Pro Person eine Mail, keine Serienmail. Als Kontakt steht auf `/press/` `yunamii_dev@outlook.com`.
 
 ---
 
