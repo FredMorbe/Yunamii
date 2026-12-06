@@ -76,6 +76,13 @@ Realistische Einschätzung: Der Kopfbegriff „nonogram" ist hart umkämpft (Pla
 4. **Baseline messen**: PageSpeed Insights (mobil) für `/`, `/cubamii/`, `/lingua/`; Ergebnisse als Zahlen in dieses Dokument.
 5. **Google-Play-Eintrag** prüfen: Website-Feld = `https://yunamii.com/cubamii/`; Titel/Kurzbeschreibung mit „3D nonogram"; Link zurück zur Site. Gegenseitige Verlinkung stärkt Entität.
 
+**Stand (6. Dez 2026):**
+- Search Console: Domain-Property `yunamii.com` per TXT-Eintrag bei Cloudflare verifiziert (Eintrag nicht löschen). Sitemap eingereicht, 16 URLs entdeckt. Indexierung beantragt für `/`, `/cubamii/`, `/lingua/`, `/guides/`; die übrigen Seiten kommen über die Sitemap. **Ausgangslage vor dem Antrag: keine Seite indexiert** (`/cubamii/` unbekannt, `/` „Discovered – currently not indexed“). Das „gerenderte HTML“-Prüfen (Punkt 1) steht noch aus, sinnvoll erst nach der ersten Indexierung.
+- Bing: Site per Import aus der Search Console angelegt, Sitemap selbst eingereicht (Status „Processing“). IndexNow nicht aktiviert.
+- Impressum ist bereits ausgefüllt (Punkt 3 erledigt); der Kontakt-Button auf der Startseite verweist auf `impressum.html#kontakt`, der TODO-Kommentar dort ist offen.
+- Play (Cubamii): „nonogram“ steht schon in Titel, Kurz- und Langbeschreibung. Website-Feld von `https://yunamii.com` auf `https://yunamii.com/cubamii/` geändert (sofort veröffentlicht, Google nennt bis zu 1 Stunde bis zur Anzeige).
+- Offen: PageSpeed-Baseline (API-Kontingent war erschöpft), IndexNow, Prüfung der Indexierung nach 3–5 Tagen.
+
 ### Phase 1 — On-Page und Technik (Woche 2–4)
 Alles klein und ohne Redesign, im Stil der bestehenden Seiten.
 
