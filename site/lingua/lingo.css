@@ -253,6 +253,7 @@ h1 em { background: linear-gradient(transparent 66%, rgba(248, 199, 218, .24) 66
 .foot .logo { margin: 0; color: #fff; }
 .foot-links { display: flex; flex-wrap: wrap; gap: 8px 22px; }
 .foot-links a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.foot .footer-version { flex-basis: 100%; margin-top: -12px; font-size: 12px; letter-spacing: .04em; opacity: .45; }
 
 /* washi grain over everything, as on the main page */
 .grain {

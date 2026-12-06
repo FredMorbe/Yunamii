@@ -394,6 +394,7 @@ a.os-item:hover .card-arrow { transform: translate(2px, -2px); }
 .footer-links { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
 .footer-links a:hover { color: #d5fbff; text-decoration: underline; }
 .footer-trademark { flex-basis: 100%; font-size: 12px; opacity: .8; }
+.footer-version { flex-basis: 100%; margin-top: -12px; font-size: 11px; letter-spacing: .04em; opacity: .45; }
 
 /* ---- mobile menu ---- */
 .mobile-overlay { position: fixed; inset: 0; background: rgba(4, 20, 27, .6); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); z-index: 70; opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s; }

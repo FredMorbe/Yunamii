@@ -52,6 +52,7 @@ Then open http://localhost:5175.
 `.github/workflows/pages.yml` publishes `site/` to GitHub Pages on every push to `main` (build job, then deploy job). `concepts/` is not published.
 One-time setup: repository Settings → Pages → Source: **GitHub Actions**.
 The site is live at [yunamii.com](https://yunamii.com): the custom domain is set in the repository's Pages settings (HTTPS enforced). Because the workflow deploys the site, no `CNAME` file is needed in the repo.
+The small build number at the bottom left of the footers (`<span class="footer-version" data-build>dev</span>`) is set by the workflow to `v` plus the number of commits; opened from the repository it says `dev`. The generated Lingua privacy and terms pages have none. A new page with a footer needs the same span.
 
 ## Search engines
 
