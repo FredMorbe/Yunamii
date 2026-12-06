@@ -4,7 +4,8 @@
   "description": "Bundles the interactive Cubamii hero cube (three.js, tree-shaken) into site/cubamii/cube.js. The site itself has no build step; only this file is built.",
   "type": "module",
   "scripts": {
-    "build": "esbuild src/cube.js --bundle --minify --format=esm --target=es2020 --legal-comments=none --outfile=../../site/cubamii/cube.js"
+    "build": "esbuild src/cube.js --bundle --minify --format=esm --target=es2020 --legal-comments=none --banner:js=\"/*! Includes three.js, Copyright 2010-2024 three.js authors, MIT License: cube.LICENSE.txt */\" --outfile=../../site/cubamii/cube.js",
+    "postbuild": "node -e \"require('fs').copyFileSync('node_modules/three/LICENSE', '../../site/cubamii/cube.LICENSE.txt')\""
   },
   "devDependencies": {
     "esbuild": "^0.25.0",

@@ -4,11 +4,44 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Cubamii — a 3D nonogram for Android | Yunamii</title>
-  <meta name="description" content="Cubamii is a 3D nonogram for Android. Read the numbers, chisel away the empty cubes and uncover a hidden voxel model: an animal, a temple, a whole little world. Offline, no account, free to play.">
+  <meta name="description" content="Cubamii is a 3D nonogram for Android. Read the numbers, chisel away the empty cubes and uncover a hidden voxel model: an animal, a temple, a whole little world. No game account, free to play.">
   <meta name="theme-color" content="#0a3b52">
   <meta property="og:title" content="Cubamii — carve a block, find what hides inside">
-  <meta property="og:description" content="A 3D nonogram for Android: chisel away the empty cubes and uncover a hidden voxel model. Offline, no account, free to play.">
+  <meta property="og:description" content="A 3D nonogram for Android: chisel away the empty cubes and uncover a hidden voxel model. No game account, free to play.">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Yunamii Studio">
+  <meta property="og:url" content="https://yunamii.com/cubamii/">
+  <meta property="og:image" content="https://yunamii.com/cubamii/assets/promo/og-cubamii.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cubamii, a 3D nonogram: a voxel fox half carved out of a block of numbered cubes.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://yunamii.com/cubamii/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Cubamii",
+    "description": "A 3D nonogram for Android: chisel away the empty cubes and uncover a hidden voxel model.",
+    "url": "https://yunamii.com/cubamii/",
+    "image": "https://yunamii.com/cubamii/assets/promo/og-cubamii.jpg",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Android 10 or newer",
+    "installUrl": "https://play.google.com/store/apps/details?id=com.cubamii.game",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://yunamii.com/#studio",
+      "name": "Yunamii Studio",
+      "url": "https://yunamii.com/",
+      "logo": "https://yunamii.com/assets/brand/yunamii-y.webp"
+    }
+  }
+  </script>
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <!-- This page lives one folder below the main site and shares its stylesheet, backdrop and page scripts (../css, ../js, ../assets).
        The first screen is announced up front, as on the main page: the fonts and the scripts. The block itself (cube.js, three.js) is
@@ -85,7 +118,7 @@
           <h1 id="heroTitle"><span>Carve a block.</span><span><em>Find what hides inside.</em></span></h1>
           <p>Cubamii is a 3D nonogram for Android. Read the numbers, chisel away the empty cubes and watch a hidden voxel model appear: an animal, a temple, a whole little world.</p>
           <div class="hero-buttons">
-            <a href="https://play.google.com/store/apps/details?id=com.cubamii.game" class="pill magnetic play-pill" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 2.6c-.3.2-.5.6-.5 1.1v16.6c0 .5.2.9.5 1.1l9.4-9.4L4.5 2.6zm10.9 8.2 2.8-2.8L6.2 1.4l9.2 9.4zm0 2.4-9.2 9.4 12-6.6-2.8-2.8zm3.9-3.4-3 3 3 3 3.1-1.7c.9-.5.9-1.9 0-2.4l-3.1-1.9z"/></svg>Get it on Google Play <span aria-hidden="true">↗</span></a>
+            <a href="https://play.google.com/store/apps/details?id=com.cubamii.game" class="play-badge" target="_blank" rel="noopener"><img src="../assets/brand/google-play-badge.svg" alt="Get it on Google Play" width="239" height="71"></a>
             <a href="#how" class="outline">How it plays</a>
           </div>
         </div>
@@ -177,7 +210,6 @@
             <div class="panel-visual panel-visual--cm panel-visual--puzzle">
               <div class="phones" data-phones role="group" aria-roledescription="carousel" aria-label="Puzzle screenshots">
                 <figure class="phone" data-caption="Read the numbers"><img src="assets/store/read-the-numbers.webp" alt="Read the numbers: they tell you how many cubes stay in each row. A puzzle block with a clue on every cube" width="720" height="1280" loading="lazy" decoding="async"></figure>
-                <figure class="phone" data-caption="One cube, three lines"><img src="assets/store/three-lines.webp" alt="One cube, three lines: a selected cube and the three lines that pass through it" width="720" height="1280" loading="lazy" decoding="async"></figure>
                 <figure class="phone" data-caption="Layer by layer"><img src="assets/store/layer-by-layer.webp" alt="Layer by layer: the same block with five and with three of its seven layers" width="720" height="1280" loading="lazy" decoding="async"></figure>
                 <figure class="phone" data-caption="Uncover the hidden figure"><img src="assets/store/hidden-figure.webp" alt="Uncover the hidden figure: the puzzle in progress beside the finished voxel fox" width="720" height="1280" loading="lazy" decoding="async"></figure>
               </div>
@@ -281,7 +313,7 @@
           <p>Landmarks, vehicles and dioramas are also sold as single packs, if you only want one of them.</p>
         </article>
       </div>
-      <p class="plans-note reveal">Without Premium the app shows ads: an occasional full-screen ad when a new puzzle opens, and videos you choose to watch for a hint. The daily puzzle opens once a day after a short video.</p>
+      <p class="plans-note reveal">Without Premium the app shows ads: an occasional full-screen ad when a new puzzle opens, and videos you choose to watch for a hint. The daily puzzle and the daily picture each open once a day after a short video, and so does every cube of the weekly puzzle. Offline you can miss two full-screen ads; after that, new puzzles open again once you have watched two videos.</p>
     </section>
 
     <!-- ============ CALM ============ -->
@@ -294,9 +326,9 @@
         <div class="about-copy reveal">
           <div class="section-kicker">CALM BY DESIGN</div>
           <h2 id="calmTitle">Think at <em>your own pace.</em></h2>
-          <p>Cubamii is a brain teaser for quiet moments. It works without a connection, needs no game account, and keeps your progress on your phone.</p>
+          <p>Cubamii is a brain teaser for quiet moments. It needs no game account and keeps your progress on your phone. With Premium it works entirely without a connection; the free version needs one now and then for its ads.</p>
           <ul class="facts">
-            <li><b>Offline</b><span>every puzzle works without internet</span></li>
+            <li><b>Offline</b><span>entirely with Premium, in the free version for a while</span></li>
             <li><b>No game account</b><span>open it and start, nothing to sign up for</span></li>
             <li><b>Three languages</b><span>English, German and Traditional Chinese</span></li>
           </ul>
@@ -332,7 +364,7 @@
           <h2>Ready to <em>carve?</em></h2>
           <p>Free on Google Play, for Android 10 and newer.</p>
         </div>
-        <a href="https://play.google.com/store/apps/details?id=com.cubamii.game" class="pill pill--lg magnetic play-pill" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 2.6c-.3.2-.5.6-.5 1.1v16.6c0 .5.2.9.5 1.1l9.4-9.4L4.5 2.6zm10.9 8.2 2.8-2.8L6.2 1.4l9.2 9.4zm0 2.4-9.2 9.4 12-6.6-2.8-2.8zm3.9-3.4-3 3 3 3 3.1-1.7c.9-.5.9-1.9 0-2.4l-3.1-1.9z"/></svg>Get it on Google Play <span aria-hidden="true">↗</span></a>
+        <a href="https://play.google.com/store/apps/details?id=com.cubamii.game" class="play-badge play-badge--lg" target="_blank" rel="noopener"><img src="../assets/brand/google-play-badge.svg" alt="Get it on Google Play" width="239" height="71"></a>
       </div>
     </section>
   </main>
@@ -342,7 +374,8 @@
     <div class="footer shell">
       <a href="../" class="logo" aria-label="Yunamii Studio, back to the main page"><span class="logomark" aria-hidden="true"></span><span class="logo-name" aria-hidden="true"></span></a>
       <span class="footer-note">Made with imagination, intention &amp; care.</span>
-      <span class="footer-links"><a href="../">Yunamii Studio</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a><a href="terms/">Terms</a><span>© 2026 Yunamii Studio</span></span>
+      <span class="footer-links"><a href="../">Yunamii Studio</a><a href="../impressum.html">Legal notice</a><a href="../datenschutz.html">Privacy policy</a><a href="terms/">Terms</a><span>© 2026 Yunamii Studio</span></span>
+      <span class="footer-trademark">Google Play is a trademark of Google LLC.</span>
     </div>
   </footer>
 </div>

@@ -5,24 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Yunamii Lingua — Learn Mandarin, Japanese and Korean with pictures</title>
   <meta name="description" content="Yunamii Lingua teaches Mandarin, Japanese and Korean the picture-first way: see it, hear it, learn the word. Works offline, no account, no ads. Coming soon.">
-  <meta name="theme-color" content="#eef9fb">
+  <meta name="theme-color" content="#0a3b52">
   <meta property="og:title" content="Yunamii Lingua — See it. Hear it. Learn the word.">
   <meta property="og:description" content="Learn Mandarin, Japanese and Korean with pictures, short lessons and small games. Coming soon.">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Yunamii Studio">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:url" content="https://yunamii.com/lingua/">
   <meta property="og:image" content="https://yunamii.com/lingua/assets/promo/learn-with-pictures.webp">
   <link rel="canonical" href="https://yunamii.com/lingua/">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <!-- The page is set in the app's own look and fonts (tools/build-lingo-fonts.py). The first screen is the headline and the word card. -->
+  <!-- The app's own cards, buttons and fonts (tools/build-lingo-fonts.py) on the background of the main page. The first screen is the headline and the word card. -->
   <link rel="preload" href="assets/fonts/nunito-900.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/nunito-600.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/words/cat.webp" as="image" type="image/webp" fetchpriority="high">
   <link rel="modulepreload" href="lingo.js">
   <link rel="modulepreload" href="../js/ui.js">
+  <link rel="modulepreload" href="../js/backdrop.js">
   <link rel="stylesheet" href="lingo.css">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+<div class="grain" aria-hidden="true"></div>
 
 <header class="head" id="head">
   <div class="wrap head-in">
@@ -39,6 +43,8 @@
 <main id="top">
   <!-- ============ HERO: the app's own loop to try: pick a picture and a language, see the word, hear it ============ -->
   <section class="hero" id="hero" aria-labelledby="heroTitle">
+    <canvas class="hero-bg" id="bg" aria-hidden="true"></canvas>
+    <canvas class="hero-bg" id="bg-fx" aria-hidden="true"></canvas>
     <div class="wrap hero-in">
       <div class="hero-copy">
         <p class="brandline"><img src="assets/icon.webp" alt="" width="56" height="56"><span>Yunamii Lingua</span><span class="soon">Coming soon</span></p>
@@ -59,7 +65,6 @@
         </div>
 
         <div class="stage">
-          <span class="sun" aria-hidden="true"></span>
           <!-- the same picture in the other two languages, peeking out behind the card (lingo.js fills them) -->
           <button type="button" class="peek peek--left" data-peek><span class="peek-word"></span><small></small></button>
           <button type="button" class="peek peek--right" data-peek><span class="peek-word"></span><small></small></button>
@@ -85,15 +90,11 @@
         </div>
       </div>
     </div>
-    <svg class="hills" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true">
-      <path fill="#b9e3da" d="M0 78C170 20 340 30 520 76s360 62 560 8 280-52 360-30v96H0Z"/>
-      <path fill="#f8ddb6" d="M0 118c200-52 390-34 590 0s350 18 520-22 250-28 330-8v62H0Z"/>
-      <path fill="#f3fbfc" d="M0 132c230-30 430 8 660 6s390-40 570-34 150 18 210 26v20H0Z"/>
-    </svg>
   </section>
 
   <!-- ============ LEARN: the app's store pictures in a row ============ -->
   <section class="learn" id="inside" aria-labelledby="learnTitle">
+    <span class="ghost-kanji" aria-hidden="true" data-parallax="-0.05">語</span>
     <div class="wrap section-head reveal">
       <div><p class="kicker">Learn</p><h2 id="learnTitle">Pictures first, <em>words second.</em></h2></div>
       <p>Most new words arrive as a small paper-collage picture; the others get a card with a note and an example. Then you build sentences from words you already know, on a course that winds across a painted island.</p>
@@ -157,6 +158,7 @@
 
   <!-- ============ LANGUAGES: one island each ============ -->
   <section class="isles" id="languages" aria-labelledby="islesTitle">
+    <span class="ghost-kanji" aria-hidden="true" data-parallax="-0.05">島</span>
     <div class="wrap section-head reveal">
       <div><p class="kicker">Languages</p><h2 id="islesTitle">Three languages, <em>three islands.</em></h2></div>
       <p>Each course is its own painted island with a winding path. Word meanings and explanations come in English, German or Traditional Chinese.</p>
@@ -194,6 +196,7 @@
 
   <!-- ============ PRIVACY ============ -->
   <section class="quiet" id="privacy" aria-labelledby="privacyTitle">
+    <span class="ghost-kanji" aria-hidden="true" data-parallax="-0.05">守</span>
     <div class="wrap quiet-in">
       <div class="reveal">
         <p class="kicker">Private by design</p>
@@ -224,9 +227,10 @@
 </main>
 
 <footer class="foot">
+  <div class="waves" data-seigaiha aria-hidden="true"></div>
   <div class="wrap foot-in">
     <a href="../" class="logo" aria-label="Yunamii Studio — main page"><span class="logomark" aria-hidden="true"></span><span class="logo-name" aria-hidden="true"></span></a>
-    <nav class="foot-links" aria-label="Legal"><a href="../">Yunamii Studio</a><a href="privacy/">App privacy</a><a href="terms/">App terms</a><a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a></nav>
+    <nav class="foot-links" aria-label="Legal"><a href="../">Yunamii Studio</a><a href="privacy/">App privacy</a><a href="terms/">App terms</a><a href="../impressum.html">Legal notice</a><a href="../datenschutz.html">Website privacy</a></nav>
     <span>© 2026 Yunamii Studio</span>
   </div>
 </footer>

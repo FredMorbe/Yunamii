@@ -393,6 +393,7 @@ a.os-item:hover .card-arrow { transform: translate(2px, -2px); }
 .footer-note { letter-spacing: .04em; font-family: var(--serif); font-style: italic; font-size: 15px; }
 .footer-links { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
 .footer-links a:hover { color: #d5fbff; text-decoration: underline; }
+.footer-trademark { flex-basis: 100%; font-size: 12px; opacity: .8; }
 
 /* ---- mobile menu ---- */
 .mobile-overlay { position: fixed; inset: 0; background: rgba(4, 20, 27, .6); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); z-index: 70; opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s; }
@@ -418,6 +419,9 @@ a.os-item:hover .card-arrow { transform: translate(2px, -2px); }
 .legal .draft { margin: 18px 0 8px; padding: 14px 18px; border-radius: 14px; background: rgba(255, 214, 120, .12); border: 1px solid rgba(255, 214, 120, .45); color: #ffe9b0; font-size: 14px; }
 .legal .ph { background: rgba(255, 214, 120, .18); border-radius: 4px; padding: 0 5px; color: #ffe9b0; }
 .legal address { font-style: normal; }
+.legal .lang-select { margin: 0 0 28px; font-size: 14px; }
+.legal .lang-select label { display: inline-flex; align-items: center; gap: 10px; }
+.legal .lang-select select { font: inherit; color: #fff; background: var(--page); border: 1px solid rgba(255, 255, 255, .35); border-radius: 999px; padding: 8px 14px; color-scheme: dark; cursor: pointer; }
 
 /* ---- responsive ---- */
 @media (min-width: 1200px) { .hero-vert { display: block; } }
@@ -550,7 +554,11 @@ a.os-item:hover .card-arrow { transform: translate(2px, -2px); }
 .feature-copy p { margin: 0 0 22px; max-width: 46ch; color: var(--muted); font-size: 17px; line-height: 1.7; }
 .feature-copy .facts { max-width: 440px; margin-bottom: 8px; }
 .feature-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-top: 26px; }
-.play-pill svg { width: 18px; height: 18px; flex: 0 0 auto; fill: currentColor; }
+/* Google's official badge: never recoloured or cropped, at least 28px high, a quarter of its height kept free around it */
+.play-badge { position: relative; z-index: 2; display: inline-block; line-height: 0; border-radius: 8px; }
+.play-badge img { width: auto; height: 52px; }
+.play-badge--lg img { height: 60px; }
+@media (max-width: 760px) { .play-badge img { height: 40px; } .play-badge--lg img { height: 48px; } }
 /* the second feature mirrors the first: copy on the left, the window on the right (on narrow screens the copy comes first, as in the markup) */
 @media (min-width: 900px) {
   .feature--flip .feature-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }

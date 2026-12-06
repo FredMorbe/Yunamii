@@ -27,7 +27,7 @@ function softColumn(g, x, top, w, bottom, rgb, aTop, aMid, aBot) {
 // ---- backdrop (static; the water shimmer and ripples are drawn per frame) -----------------
 // An out-of-focus "photo": everything is drawn as soft shapes at low resolution, then scaled up with a blur,
 // so no detail is needed and it looks the same at every window size.
-export function makeBackdrop(W, H, dpr, yH, wide, focus) {
+export function makeBackdrop(W, H, dpr, yH, wide, focus, { blossoms = true } = {}) {
   const SC = 0.25, PAD = Math.round(14 * dpr);
   const far = canvasOf(W * SC, H * SC);
   const g = far.getContext('2d');
@@ -71,7 +71,7 @@ export function makeBackdrop(W, H, dpr, yH, wide, focus) {
     [[W * 0.96, H * 0.06], [W * 0.9, H * 0.17], [W * 0.8, H * 0.27]],
   ];
   g.lineCap = 'round';
-  for (const [p0, p1, p2] of branches) {
+  for (const [p0, p1, p2] of blossoms ? branches : []) {
     g.strokeStyle = 'rgba(86,46,70,0.7)'; g.lineWidth = 7 * q;
     g.beginPath(); g.moveTo(p0[0], p0[1]); g.quadraticCurveTo(p1[0], p1[1], p2[0], p2[1]); g.stroke();
     for (let i = 0; i < 26; i++) {

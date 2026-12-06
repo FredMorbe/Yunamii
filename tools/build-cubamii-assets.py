@@ -24,7 +24,6 @@ CARDS = {
     "layer-by-layer": "03-layer-by-layer",
     "hidden-figure": "04-uncover-the-hidden-figure",
     "collection": "05-build-your-collection",
-    "three-lines": "06-one-cube-three-lines",
     "next-puzzle": "07-daily-and-weekly-puzzles",
     "garden": "08-a-garden-made-of-cubes",
     "animals": "09-collection-animals",

@@ -1,6 +1,6 @@
 // Design switcher for the concept review: a small bar at the foot of every concept page that leads to
 // all the designs (also with the number keys, 0 is the main page). The main page does not load it and
-// does not link to the concepts, which are published under /sandbox/. It finds the concepts from its own
+// does not link to the concepts, which are not published (the local server serves them under /sandbox/). It finds the concepts from its own
 // location (shared/ inside the concepts folder), so it works wherever that folder is served.
 
 const DESIGNS = [
