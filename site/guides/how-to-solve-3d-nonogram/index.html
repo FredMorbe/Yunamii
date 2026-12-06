@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>How to Solve a 3D Nonogram: Step-by-Step Guide | Yunamii</title>
+  <meta name="description" content="Learn to solve 3D nonograms with logic, not guesswork: how to read the clues, the first safe moves and tricks for hidden rows. Worked example included.">
+  <meta name="theme-color" content="#0a3b52">
+  <meta property="og:title" content="How to solve a 3D nonogram">
+  <meta property="og:description" content="Read the clues, make the first safe moves and handle hidden rows. With a worked example.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Yunamii Studio">
+  <meta property="og:url" content="https://yunamii.com/guides/how-to-solve-3d-nonogram/">
+  <meta property="og:image" content="https://yunamii.com/cubamii/assets/promo/og-cubamii.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://yunamii.com/guides/how-to-solve-3d-nonogram/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "How to solve a 3D nonogram",
+        "description": "Learn to solve 3D nonograms with logic, not guesswork: how to read the clues, the first safe moves and tricks for hidden rows. Worked example included.",
+        "image": "https://yunamii.com/cubamii/assets/promo/og-cubamii.jpg",
+        "datePublished": "2026-12-06",
+        "dateModified": "2026-12-06",
+        "inLanguage": "en",
+        "mainEntityOfPage": "https://yunamii.com/guides/how-to-solve-3d-nonogram/",
+        "author": {
+          "@type": "Organization",
+          "name": "Yunamii Studio",
+          "url": "https://yunamii.com/",
+          "logo": "https://yunamii.com/assets/brand/yunamii-y.webp"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Yunamii Studio",
+          "url": "https://yunamii.com/",
+          "logo": "https://yunamii.com/assets/brand/yunamii-y.webp"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Yunamii Studio",
+            "item": "https://yunamii.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Guides",
+            "item": "https://yunamii.com/guides/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "How to solve a 3D nonogram",
+            "item": "https://yunamii.com/guides/how-to-solve-3d-nonogram/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <link rel="stylesheet" href="../../css/site.css">
+  <link rel="stylesheet" href="../../css/guides.css">
+</head>
+<body class="legal-page guide-page">
+<div class="site">
+  <header class="head">
+    <div class="shell head-in">
+      <a href="../../" class="logo" aria-label="Yunamii Studio — home"><span class="logomark" aria-hidden="true"></span><span class="logo-name" aria-hidden="true"></span></a>
+      <div class="head-actions"><a href="../" class="outline">All guides</a></div>
+    </div>
+  </header>
+
+  <main class="guide">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Yunamii Studio</a><span aria-hidden="true">/</span><a href="../../guides/">Guides</a><span aria-hidden="true">/</span><span aria-current="page">How to solve a 3D nonogram</span></nav>
+    <article>
+      <p class="kicker">Puzzles · Cubamii</p>
+      <h1>How to solve a 3D nonogram</h1>
+      <p class="byline">By Yunamii Studio · Updated 6 December 2026</p>
+      <p class="lede">A 3D nonogram is a logic puzzle on a block of cubes. The numbers tell you how many cubes of a hidden model lie in each row, and your job is to chisel away every cube that does not belong. You never need to guess. This guide starts with the flat version, where the logic is easiest to see, and then adds the third dimension.</p>
+
+      <h2>The idea in one minute</h2>
+      <ul>
+        <li>Every puzzle block hides a <strong>voxel model</strong>: a shape built from cubes, such as a fox, a pagoda or a garden.</li>
+        <li>Cubes show <strong>numbers</strong> on their faces. A number counts how many cubes of the row straight through the block, behind that face, belong to the model.</li>
+        <li>You <strong>chisel away</strong> the cubes that do not belong and <strong>paint</strong> the ones that do. When nothing is left to chisel, the model is finished.</li>
+      </ul>
+
+      <h2>Step 1: learn the logic on a flat grid</h2>
+      <p>Every trick in 3D is a trick from the flat puzzle, so it pays to see it once on a small grid. Here is a 5 × 5 puzzle. The numbers beside a row or above a column say how long the groups of filled cells are, in order. A <strong>2 2</strong> means a group of two, at least one gap, then another group of two.</p>
+      <div class="figure-grid">
+        <figure><svg class="nono" viewBox="0 0 220 202" role="img" aria-label="5 by 5 puzzle, rows 2 2, 5, 5, 3, 1 and columns 3, 4, 4, 4, 3, nothing filled yet"><text x="65" y="22" text-anchor="middle">3</text><text x="99" y="22" text-anchor="middle">4</text><text x="133" y="22" text-anchor="middle">4</text><text x="167" y="22" text-anchor="middle">4</text><text x="201" y="22" text-anchor="middle">3</text><text x="22" y="52" text-anchor="end">2</text><text x="40" y="52" text-anchor="end">2</text><text x="40" y="86" text-anchor="end">5</text><text x="40" y="120" text-anchor="end">5</text><text x="40" y="154" text-anchor="end">3</text><text x="40" y="188" text-anchor="end">1</text><rect class="cell" x="48" y="30" width="34" height="34"/><rect class="cell" x="82" y="30" width="34" height="34"/><rect class="cell" x="116" y="30" width="34" height="34"/><rect class="cell" x="150" y="30" width="34" height="34"/><rect class="cell" x="184" y="30" width="34" height="34"/><rect class="cell" x="48" y="64" width="34" height="34"/><rect class="cell" x="82" y="64" width="34" height="34"/><rect class="cell" x="116" y="64" width="34" height="34"/><rect class="cell" x="150" y="64" width="34" height="34"/><rect class="cell" x="184" y="64" width="34" height="34"/><rect class="cell" x="48" y="98" width="34" height="34"/><rect class="cell" x="82" y="98" width="34" height="34"/><rect class="cell" x="116" y="98" width="34" height="34"/><rect class="cell" x="150" y="98" width="34" height="34"/><rect class="cell" x="184" y="98" width="34" height="34"/><rect class="cell" x="48" y="132" width="34" height="34"/><rect class="cell" x="82" y="132" width="34" height="34"/><rect class="cell" x="116" y="132" width="34" height="34"/><rect class="cell" x="150" y="132" width="34" height="34"/><rect class="cell" x="184" y="132" width="34" height="34"/><rect class="cell" x="48" y="166" width="34" height="34"/><rect class="cell" x="82" y="166" width="34" height="34"/><rect class="cell" x="116" y="166" width="34" height="34"/><rect class="cell" x="150" y="166" width="34" height="34"/><rect class="cell" x="184" y="166" width="34" height="34"/></svg><figcaption><strong>The puzzle.</strong> Rows read 2 2, 5, 5, 3, 1; columns read 3, 4, 4, 4, 3.</figcaption></figure>
+          <figure><svg class="nono" viewBox="0 0 220 202" role="img" aria-label="After step one: rows 1, 2 and 3 are filled in"><text x="65" y="22" text-anchor="middle">3</text><text x="99" y="22" text-anchor="middle">4</text><text x="133" y="22" text-anchor="middle">4</text><text x="167" y="22" text-anchor="middle">4</text><text x="201" y="22" text-anchor="middle">3</text><text x="22" y="52" text-anchor="end">2</text><text x="40" y="52" text-anchor="end">2</text><text x="40" y="86" text-anchor="end">5</text><text x="40" y="120" text-anchor="end">5</text><text x="40" y="154" text-anchor="end">3</text><text x="40" y="188" text-anchor="end">1</text><rect class="fill" x="49" y="31" width="32" height="32" rx="5"/><rect class="fill" x="83" y="31" width="32" height="32" rx="5"/><rect class="cell" x="116" y="30" width="34" height="34"/><path class="cross" d="M126 40L140 54M140 40L126 54"/><rect class="fill" x="151" y="31" width="32" height="32" rx="5"/><rect class="fill" x="185" y="31" width="32" height="32" rx="5"/><rect class="fill" x="49" y="65" width="32" height="32" rx="5"/><rect class="fill" x="83" y="65" width="32" height="32" rx="5"/><rect class="fill" x="117" y="65" width="32" height="32" rx="5"/><rect class="fill" x="151" y="65" width="32" height="32" rx="5"/><rect class="fill" x="185" y="65" width="32" height="32" rx="5"/><rect class="fill" x="49" y="99" width="32" height="32" rx="5"/><rect class="fill" x="83" y="99" width="32" height="32" rx="5"/><rect class="fill" x="117" y="99" width="32" height="32" rx="5"/><rect class="fill" x="151" y="99" width="32" height="32" rx="5"/><rect class="fill" x="185" y="99" width="32" height="32" rx="5"/><rect class="cell" x="48" y="132" width="34" height="34"/><rect class="cell" x="82" y="132" width="34" height="34"/><rect class="cell" x="116" y="132" width="34" height="34"/><rect class="cell" x="150" y="132" width="34" height="34"/><rect class="cell" x="184" y="132" width="34" height="34"/><rect class="cell" x="48" y="166" width="34" height="34"/><rect class="cell" x="82" y="166" width="34" height="34"/><rect class="cell" x="116" y="166" width="34" height="34"/><rect class="cell" x="150" y="166" width="34" height="34"/><rect class="cell" x="184" y="166" width="34" height="34"/></svg><figcaption><strong>Lines that fit exactly.</strong> A crossed cell is known to be empty.</figcaption></figure>
+          <figure><svg class="nono" viewBox="0 0 220 202" role="img" aria-label="After step two: columns 1, 3 and 5 are finished"><text x="65" y="22" text-anchor="middle">3</text><text x="99" y="22" text-anchor="middle">4</text><text x="133" y="22" text-anchor="middle">4</text><text x="167" y="22" text-anchor="middle">4</text><text x="201" y="22" text-anchor="middle">3</text><text x="22" y="52" text-anchor="end">2</text><text x="40" y="52" text-anchor="end">2</text><text x="40" y="86" text-anchor="end">5</text><text x="40" y="120" text-anchor="end">5</text><text x="40" y="154" text-anchor="end">3</text><text x="40" y="188" text-anchor="end">1</text><rect class="fill" x="49" y="31" width="32" height="32" rx="5"/><rect class="fill" x="83" y="31" width="32" height="32" rx="5"/><rect class="cell" x="116" y="30" width="34" height="34"/><path class="cross" d="M126 40L140 54M140 40L126 54"/><rect class="fill" x="151" y="31" width="32" height="32" rx="5"/><rect class="fill" x="185" y="31" width="32" height="32" rx="5"/><rect class="fill" x="49" y="65" width="32" height="32" rx="5"/><rect class="fill" x="83" y="65" width="32" height="32" rx="5"/><rect class="fill" x="117" y="65" width="32" height="32" rx="5"/><rect class="fill" x="151" y="65" width="32" height="32" rx="5"/><rect class="fill" x="185" y="65" width="32" height="32" rx="5"/><rect class="fill" x="49" y="99" width="32" height="32" rx="5"/><rect class="fill" x="83" y="99" width="32" height="32" rx="5"/><rect class="fill" x="117" y="99" width="32" height="32" rx="5"/><rect class="fill" x="151" y="99" width="32" height="32" rx="5"/><rect class="fill" x="185" y="99" width="32" height="32" rx="5"/><rect class="cell" x="48" y="132" width="34" height="34"/><path class="cross" d="M58 142L72 156M72 142L58 156"/><rect class="cell" x="82" y="132" width="34" height="34"/><rect class="fill" x="117" y="133" width="32" height="32" rx="5"/><rect class="cell" x="150" y="132" width="34" height="34"/><rect class="cell" x="184" y="132" width="34" height="34"/><path class="cross" d="M194 142L208 156M208 142L194 156"/><rect class="cell" x="48" y="166" width="34" height="34"/><path class="cross" d="M58 176L72 190M72 176L58 190"/><rect class="cell" x="82" y="166" width="34" height="34"/><rect class="fill" x="117" y="167" width="32" height="32" rx="5"/><rect class="cell" x="150" y="166" width="34" height="34"/><rect class="cell" x="184" y="166" width="34" height="34"/><path class="cross" d="M194 176L208 190M208 176L194 190"/></svg><figcaption><strong>Use the columns.</strong> Columns 1, 3 and 5 are finished.</figcaption></figure>
+          <figure><svg class="nono" viewBox="0 0 220 202" role="img" aria-label="The solved puzzle, a heart"><text x="65" y="22" text-anchor="middle">3</text><text x="99" y="22" text-anchor="middle">4</text><text x="133" y="22" text-anchor="middle">4</text><text x="167" y="22" text-anchor="middle">4</text><text x="201" y="22" text-anchor="middle">3</text><text x="22" y="52" text-anchor="end">2</text><text x="40" y="52" text-anchor="end">2</text><text x="40" y="86" text-anchor="end">5</text><text x="40" y="120" text-anchor="end">5</text><text x="40" y="154" text-anchor="end">3</text><text x="40" y="188" text-anchor="end">1</text><rect class="fill" x="49" y="31" width="32" height="32" rx="5"/><rect class="fill" x="83" y="31" width="32" height="32" rx="5"/><rect class="cell" x="116" y="30" width="34" height="34"/><path class="cross" d="M126 40L140 54M140 40L126 54"/><rect class="fill" x="151" y="31" width="32" height="32" rx="5"/><rect class="fill" x="185" y="31" width="32" height="32" rx="5"/><rect class="fill" x="49" y="65" width="32" height="32" rx="5"/><rect class="fill" x="83" y="65" width="32" height="32" rx="5"/><rect class="fill" x="117" y="65" width="32" height="32" rx="5"/><rect class="fill" x="151" y="65" width="32" height="32" rx="5"/><rect class="fill" x="185" y="65" width="32" height="32" rx="5"/><rect class="fill" x="49" y="99" width="32" height="32" rx="5"/><rect class="fill" x="83" y="99" width="32" height="32" rx="5"/><rect class="fill" x="117" y="99" width="32" height="32" rx="5"/><rect class="fill" x="151" y="99" width="32" height="32" rx="5"/><rect class="fill" x="185" y="99" width="32" height="32" rx="5"/><rect class="cell" x="48" y="132" width="34" height="34"/><path class="cross" d="M58 142L72 156M72 142L58 156"/><rect class="fill" x="83" y="133" width="32" height="32" rx="5"/><rect class="fill" x="117" y="133" width="32" height="32" rx="5"/><rect class="fill" x="151" y="133" width="32" height="32" rx="5"/><rect class="cell" x="184" y="132" width="34" height="34"/><path class="cross" d="M194 142L208 156M208 142L194 156"/><rect class="cell" x="48" y="166" width="34" height="34"/><path class="cross" d="M58 176L72 190M72 176L58 190"/><rect class="cell" x="82" y="166" width="34" height="34"/><path class="cross" d="M92 176L106 190M106 176L92 190"/><rect class="fill" x="117" y="167" width="32" height="32" rx="5"/><rect class="cell" x="150" y="166" width="34" height="34"/><path class="cross" d="M160 176L174 190M174 176L160 190"/><rect class="cell" x="184" y="166" width="34" height="34"/><path class="cross" d="M194 176L208 190M208 176L194 190"/></svg><figcaption><strong>Solved:</strong> a heart.</figcaption></figure>
+      </div>
+      <ol>
+        <li><strong>Start with lines that fill up exactly.</strong> Row 1 reads 2 2. Two cells, a gap and two more cells need 2 + 1 + 2 = 5 cells, the whole row, so there is only one way to place it. Rows 2 and 3 read 5, so they are completely filled.</li>
+        <li><strong>Use the columns.</strong> Columns 1 and 5 read 3, and rows 1 to 3 already give each of them three filled cells, so the rest is empty. Column 3 reads 4, but its top cell is a gap, so the 4 has to fill rows 2 to 5.</li>
+        <li><strong>Finish with what is left.</strong> Columns 2 and 4 read 4. Rows 1 to 3 are filled, and a single group has to be unbroken, so row 4 is filled and row 5 is empty. Check rows 4 and 5 (3 and 1): both match.</li>
+      </ol>
+      <p>Every step had a reason. Not once did the solution depend on a guess, and that is the whole spirit of the puzzle.</p>
+
+      <h2>Step 2: add the third dimension</h2>
+      <p>A 3D nonogram is the same puzzle with depth. Every cube sits in three rows at once: one running left to right, one front to back and one bottom to top. In Cubamii you tap a cube and its faces show the three numbers. Each face counts the row straight through the block behind it.</p>
+      <p>A small frame around a number tells you how the cubes are grouped:</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Frame</th><th>What it means</th></tr></thead>
+        <tbody>
+          <tr><td>No frame</td><td>All cubes of the row sit together in one group.</td></tr>
+          <tr><td>Circle</td><td>Exactly two groups, separated by at least one empty cube.</td></tr>
+          <tr><td>Square</td><td>Three or more groups.</td></tr>
+          <tr><td>Blank face</td><td>This row’s clue is hidden. Use the other two directions.</td></tr>
+          <tr><td>Grey number</td><td>The row is finished: nothing is left to chisel, and every cube still there belongs to the model.</td></tr>
+        </tbody>
+      </table></div>
+
+      <h2>Step 3: your first moves</h2>
+      <ol>
+        <li><strong>Clear the zeros.</strong> A 0 means no cube of that row belongs to the model, so the whole row can go. Cubamii has a “Clear 0s” button that does all of them at once. Starting here usually opens up the block.</li>
+        <li><strong>Fill rows that are completely full.</strong> If a number equals the length of its row, every cube in the row belongs to the model. Paint them.</li>
+        <li><strong>Look for overlap.</strong> A group of n cubes in a row of length L that must stay together always covers the middle 2n − L cubes, however it slides. In a row of 7 with a plain 5, the three middle cubes are certain.</li>
+        <li><strong>Read the frame.</strong> A circled 4 in a row of 5 means two groups with a gap, which only fits if the gap is in the middle: both ends of the row belong to the model.</li>
+        <li><strong>Cross-check the directions.</strong> A cube has to agree with all three of its rows. If one row proves it is empty, it is empty, whatever the others say. Every cube you remove or confirm gives new information to the rows that pass through it.</li>
+        <li><strong>Reach the inside.</strong> When the cubes you need are hidden behind others, rotate the block, turn on X-ray, or use the peel rail: pick X, Y or Z and slide to take off layers one at a time.</li>
+      </ol>
+
+      <div class="callout">
+        <p><strong>Rule of thumb:</strong> make a move only when you can name the row that proves it. If you can’t, look at another row or another side of the block first.</p>
+      </div>
+
+      <h2>Common mistakes</h2>
+      <ul>
+        <li><strong>Guessing.</strong> It feels fast and costs you a mistake. A wrong cut is refused and counted.</li>
+        <li><strong>Overlooking the frame.</strong> A circle or square changes where gaps can be. It is easy to read only the number.</li>
+        <li><strong>Staying on one side.</strong> The clue you need is often on a face you cannot currently see. Turn the block.</li>
+        <li><strong>Fixating on a blank face.</strong> A hidden clue is not missing information: the other directions already carry enough to solve the puzzle.</li>
+      </ul>
+
+      <h2>When you are stuck</h2>
+      <p>Look for a grey number first: it marks rows that need no more work, which makes the rest easier to see. Still nothing? Tap <strong>Hint</strong>. It first shows you the row and, if you ask again, the cube. Undo is always available, so there is no pressure to be right the first time.</p>
+
+    <aside class="cta-box">
+      <h2>Try it on a real block</h2>
+      <p>Cubamii is a 3D nonogram for Android. It starts with a short guided tutorial on a block of 27 cubes, and a hint and undo are always there. Free to play, no game account.</p>
+      <div class="cta-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.cubamii.game" class="pill" target="_blank" rel="noopener">Get Cubamii on Google Play <span aria-hidden="true">↗</span></a>
+        <a href="../../cubamii/" class="outline">About Cubamii</a>
+      </div>
+    </aside>
+
+      <h2>Keep reading</h2>
+    <ul class="related"><li><a href="../what-is-a-nonogram/">What is a nonogram?<small>Rules, a short history and how the puzzle grows from a flat grid into a block of cubes.</small></a></li><li><a href="../learn-hangul/">Learn Hangul<small>24 basic letters, built into syllable blocks. The first letters, how blocks work and your first words.</small></a></li></ul>
+
+    </article>
+  </main>
+
+  <footer class="footer shell">
+    <a href="../../" class="logo" aria-label="Yunamii Studio — home"><span class="logomark" aria-hidden="true"></span><span class="logo-name" aria-hidden="true"></span></a>
+    <span class="footer-links"><a href="../../guides/">Guides</a><a href="../../press/">Press</a><a href="../../cubamii/">Cubamii</a><a href="../../lingua/">Yunamii Lingua</a><a href="../../impressum.html">Legal notice</a><a href="../../datenschutz.html">Privacy policy</a><span>© 2026 Yunamii Studio</span></span>
+    <span class="footer-version" data-build>dev</span>
+  </footer>
+</div>
+</body>
+</html>

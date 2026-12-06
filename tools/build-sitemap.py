@@ -3,7 +3,8 @@
 
 A page is listed when it has a <link rel="canonical"> that points at its own address on https://yunamii.com
 and no robots "noindex". Redirect pages (canonical points elsewhere, like /lingo/) and the 404 page are left out.
-<lastmod> is the date of the last commit that touched the page (git), so run it after committing the page changes.
+<lastmod> is the date of the last commit that touched the page (git), or today for a page with uncommitted changes.
+Run it once more after committing: the dates are then the commit dates.
 
     python tools/build-sitemap.py            write site/sitemap.xml
     python tools/build-sitemap.py --check    only compare with the file on disk (exit 1 on a difference)
@@ -11,6 +12,7 @@ and no robots "noindex". Redirect pages (canonical points elsewhere, like /lingo
 import re
 import subprocess
 import sys
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -31,13 +33,17 @@ def address(page: Path) -> str:
 
 
 def last_commit_date(page: Path) -> str:
-    out = subprocess.run(
+    """Date of the last commit that touched the page; today for a page with uncommitted changes (it is about to go live)."""
+    dirty = subprocess.run(
+        ["git", "status", "--porcelain", "--", str(page)],
+        cwd=ROOT, capture_output=True, text=True, check=True,
+    ).stdout.strip()
+    if dirty:
+        return date.today().isoformat()
+    return subprocess.run(
         ["git", "log", "-1", "--format=%cs", "--", str(page)],
         cwd=ROOT, capture_output=True, text=True, check=True,
     ).stdout.strip()
-    if not out:
-        raise SystemExit(f"{page.relative_to(ROOT)}: not committed yet, so it has no lastmod. Commit it first.")
-    return out
 
 
 def entries():

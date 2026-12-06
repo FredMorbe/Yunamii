@@ -111,6 +111,9 @@ Alles klein und ohne Redesign, im Stil der bestehenden Seiten.
 **Performance** (nach Messung in Phase 0, nur wenn nötig): LCP-Element des Start-Heros identifizieren; Preloads auf das Nötige für den ersten Bildschirm beschränken (aktuell ~20); sicherstellen, dass `cube.js` die Sicht auf den Text nicht blockiert; keine Layout-Sprünge durch Reveal. Hosting ist GitHub Pages (`Cache-Control: max-age=600`, nicht änderbar). Echte Header/301-Weiterleitungen gäbe es nur mit Cloudflare-Proxy; entschieden: vorerst nicht (Abschnitt 7).
 
 ### Phase 2 — Inhalte (Monat 2–3)
+
+**Stand 6. Dez 2026 (umgesetzt, lokal geprüft, noch nicht committet/deployt):** Hub `/guides/` und fünf Artikel: Cubamii (3D-Nonogramm lösen mit Rechenbeispiel, Was ist ein Nonogramm), Lingua (Hangul, japanische Schriften, Mandarin-Töne), dazu `/press/`. Die Cubamii-Regeln stammen aus der In-App-Legende und dem Tutorial der App; die Lingua-Artikel behaupten über die App nur, was ihre Seite sagt. Verlinkt aus den Footern von Start, Cubamii, Lingua und aus zwei FAQ-Antworten. Der Katsumii-Artikel entfällt: Katsumii bleibt auf katsumii.com (Entscheidung Abschnitt 7), ein Journal-Ratgeber gehört dorthin.
+Offen: Nutzungshinweis für Bilder auf `/press/` bestätigen, Presse-Kontaktadresse, Lingua-Artikel haben noch keine Store-Links (kommen zum Release).
 Neuer Ordner, z. B. `/guides/` — handgeschriebene statische Seiten im Site-Design. **Wenige, gute** Seiten statt Masse:
 
 | Seite | Ziel-Suchabsicht | Verlinkt auf |
