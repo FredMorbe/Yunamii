@@ -1,0 +1,94 @@
+{
+  "tool": "built-in image_gen",
+  "references": [
+    "User-supplied Katsumii hero screenshot",
+    "User-supplied Katsumii manifesto screenshot",
+    "reference/yunamii-approved-design.webp"
+  ],
+  "context": {
+    "yunamii": "Current local site source; live domain failed DNS lookup",
+    "katsumii": "https://www.katsumii.com/en/app/",
+    "guideline": "https://github.com/FredMorbe/katsumii/blob/main/KATSUMII_DESIGN_GUIDELINE.md"
+  },
+  "brief": "Use case: ui-mockup. Create a NEW original high-fidelity website art-direction image for YUNAMII, the portfolio/product hub of ONE independent software developer. The three input images are STYLE REFERENCES ONLY: reference 1 Katsumii hero and reference 2 Katsumii editorial manifesto show dark ink navy, disciplined cyan, sparse ember orange, oversized bold typography with italic emphasis, and a real-time flowing point field; reference 3 is Yunamii's prior concept with Japanese organic branches, soft teal/cyan and a bonsai, used for mood only. Do not copy their layouts or company copy. Invent a striking fresh composition, keep professional maturity, calm precision and controlled creative wow effect.\nDeliver high resolution landscape 3:2 presentation image with two generous straight-on flat desktop website artboards side by side occupying 86% width and a narrow genuinely reflowed mobile layout at right taking 14%. Small board labels outside: concept number/name, LIGHT, DARK, MOBILE. NO physical monitor or phone frames. Website content legible and dominant.\nThe actual future website MUST be implementable with code-generated graphics: smooth shader gradients, Canvas particles, SVG curves, CSS, procedural simple meshes and mathematical linework. No photo backgrounds, raster foliage, bark/sand/stone/paper image textures, prebaked renders, realistic terrain, borrowed bitmaps or complex photo-dependent imagery. Dramatic depth must result from computed geometry, simple shading and excellent composition. These are static IMAGE mockups of future coded graphics. Plain accessible HTML for all text and navigation.\nColor and type echoes of Katsumii: dark #070d16, soft-white #eef2f7, primary cyan #22d3ee with only sparse warm #ff7847 accents. In light, porcelain #f8fafc, dark navy #0f172a, accent becomes deeper blue #0369a1 for readable contrast; optional quiet warm/cool atmosphere, never washed-out illegible cyan on white. Type hierarchy can combine Yunamii's refined editorial serif with Katsumii's heavy grotesk and tiny spaced mono labels, tailored per concept. No generic SaaS bento grid, purple gradient, neon gaming UI, random Japanese glyphs, cute mascots, fake corporate claims.\nHeader lowercase wordmark \"yunamii.\", nav \"Produkte\", \"Über mich\", \"Kontakt\", visible sun/moon switch; mobile wordmark, theme toggle and menu. Eyebrow \"INDEPENDENT SOFTWARE DEVELOPER\". Personal first-person singular voice, never \"we\" or agency/team claims.\nBelow hero show the CURRENT real product lineup in a tasteful clear section: prominent \"Katsumii\" with \"Offline Trading-Journal\" and explicit CTA \"katsumii.com ↗\", a plausible schematic HTML/vector trading dashboard preview (small panels, net P&L, equity chart; illustrative not a claimed exact screenshot); compact product entries \"Cubamii\" with \"3D-Logikpuzzle für Android\" and a tasteful geometric cube icon, and \"Media Center\" with \"In Entwicklung\" and a simple media UI schematic. These do not need large screenshots or photos. Product selection can use refined tabs as on current Yunamii. Avoid fake links or live download promises for unreleased products. Tiny footer \"Idee, Design und Code — aus einer Hand.\"\nMobile artboard must show recognizable concept motif in a simpler compact composition, heading and easy-to-read featured product. No squeezing the desktop into the mobile. No code snippets or framework badges in website user-facing UI. Main visual must support rather than bury products. No watermark.",
+  "concepts": [
+    {
+      "key": "13-living-canopy",
+      "title": "Living Canopy",
+      "category": "japan",
+      "tech": "Canvas · WebGL",
+      "tag": "Bonsai",
+      "tagline": "Ein Baum aus Daten. Eine Handschrift aus Code.",
+      "description": "Ein Bonsai aus Partikeln verbindet Yunamiis organische Motive mit Katsumiis fließenden Datenfeldern. Cyan und einzelne warme Knoten setzen die Akzente.",
+      "motion": "Partikel bilden die Äste, reagieren federnd auf Berührung und finden in ihre Silhouette zurück.",
+      "prompt": "LABEL \"13 / LIVING CANOPY\". Hero signature an extraordinary wide bonsai canopy suspended as a purely generative structure: tapering curved branches drawn as densely sampled cyan/navy point paths, foliage only sparse tiny points arranged into elegantly clipped cloud-shaped canopies, fine ember points at growth tips. Trunk remains a simple smooth curved stroke, no realistic wood. Under the tree its roots dissolve horizontally into a Katsumii-like particle current that runs across the page toward product selector. No island, moss, sphere or photorealistic leaves. Large sophisticated asymmetric tree right, heavy editorial hero left with a single italic accent phrase and tiny orange punctuation. Dark code tree glows softly in cyan, light tree is deep petrol blue with few copper nodes. The branching silhouette is spare, graceful and convincingly mathematical, with deliberate Japanese negative space. Headline \"Eigene Ideen.\\nLebendige Software.\" Body \"Ich entwickle Produkte mit Klarheit, Charakter und Liebe zum Detail.\" CTA \"Meine Produkte ↗\". Product section heading \"Was hier wächst\". Use understated product tabs \"Katsumii / Cubamii / Media Center\" over one clean featured preview. Future interaction point-cloud branches elastically disperse near cursor then reform; no motion blur or duplicate text in the image. Mobile tree uses fewer branches and a compact canopy beneath title. Not a reprise of a literal illustrated bonsai; this is an elegant living data sculpture.",
+      "image_id": "29c52e82-3704-4d79-a945-542d6160eed0",
+      "saved_image": "reference/design-options/images/exec-29c52e82-3704-4d79-a945-542d6160eed0.png"
+    },
+    {
+      "key": "14-ginkgo-resonance",
+      "title": "Ginkgo Resonance",
+      "category": "japan",
+      "tech": "SVG · WebGL",
+      "tag": "Generativ",
+      "tagline": "Eine organische Form mit technischer Präzision.",
+      "description": "Eine übergroße, abstrakte Fächerform greift Katsumiis Ginkgo-Assoziation auf. Fein aufgefächerte Linien verbinden einen warmen Fokus mit kühler Klarheit.",
+      "motion": "Der Fächer atmet leicht, öffnet sich beim Scrollen und lenkt seine Linien zum Cursor.",
+      "prompt": "LABEL \"14 / GINKGO RESONANCE\". Signature a huge abstract fan-leaf-inspired mathematical line sculpture, NOT a copy of Katsumii's actual ginkgo logo. Build from hundreds of exact radiating Bezier filaments fanning from one small warm amber focus toward a scalloped two-lobed top outline. One half deep cyan, other half subtle warm silver/amber, desaturated and premium. The leaf is an open line field and small points, no realistic leaf skin or fibrous material. Composition emphatically different from standard split hero: hero title broadly across upper-left/middle, the enormous line fan sweeps from lower-left focal stem toward upper-right, headline sitting in an intentional empty pocket. Restrained edge-to-edge form with meticulous caption indices. Heading uses bold DM-Sans-like grotesk with one italic word, no script. Headline \"Aus Neugier\\nwird Eigenes.\" Body \"Software, die ich selbst vermisse. Und deshalb entwickle.\" CTA \"Produkte entdecken ↗\". On dark midnight blue cyan filaments and warm ember focal point; light cool-white with navy lines and restrained bronze focus. Below art product list laid out as fine numbered rows with Katsumii expanded and other two compact. Section \"Drei eigene Welten\". Mobile fan becomes a compact centered graphic after headline. Suggest subtle fan unfolding and breathing via animated curves. This motif is a new Yunamii graphic with a family resemblance to Katsumii, not use of the Katsumii brandmark as Yunamii logo.",
+      "image_id": "ada0f0dc-a974-4ef1-b279-19cf4491209b",
+      "saved_image": "reference/design-options/images/exec-ada0f0dc-a974-4ef1-b279-19cf4491209b.png"
+    },
+    {
+      "key": "15-tidal-observatory",
+      "title": "Tidal Observatory",
+      "category": "cosmos",
+      "tech": "WebGL-Shader",
+      "tag": "Kosmisch",
+      "tagline": "Ein stiller Horizont zwischen Wasser und Daten.",
+      "description": "Ein berechnetes Wellenfeld und eine feine Lichtkante öffnen einen weiten digitalen Horizont. Japanische Ruhe trifft auf technische Tiefe.",
+      "motion": "Wellen und Reflexe bewegen sich langsam; Berührungen erzeugen präzise auslaufende Ringe.",
+      "prompt": "LABEL \"15 / TIDAL OBSERVATORY\". Signature panoramic contemplative digital seascape made entirely from a very simple continuous sine-wave mesh with thin evenly spaced cyan vertex lines and sparse particle reflections. Low horizon near center, one tiny rising warm amber sun as a simple disc, a broad restrained cyan atmospheric arc above the horizon like an observatory scan. Absolutely no photographic ocean, foam, realistic clouds, mist image or rendered rocks. Geometry/shader depth is visible, surfaces graph-like but refined, not retro synthwave. Landscape spans whole hero width; headline anchored upper-left against calm blank sky, wave grid mostly lower hero with artful soft fade into product section. Strong cinematic horizontal emphasis different from tree/fan and usual right-side sphere. Light theme pale porcelain sky and deep-blue/copper mesh lines, dark navy sky with controlled teal reflections. Hero title \"Ruhe im Design.\\nTiefe im Detail.\" Body \"Ich baue digitale Produkte, die sich klar und selbstverständlich anfühlen.\" CTA \"Meine Arbeit entdecken ↗\". Hero display refined editorial serif for first line paired with bold sans second line, restrained orange dot. Product exhibition below organized as three connected clean tabs and one featured Katsumii row, not floating dashboard on ocean. Section \"Ausgewählte Produkte\". Mobile retain wide horizon as a short panoramic band under copy, product details stacked. Future movement subtle ripples from cursor and shader wave propagation, no video dependency.",
+      "image_id": "93899181-b96e-4deb-9334-52b4ffc1ab4a",
+      "saved_image": "reference/design-options/images/exec-93899181-b96e-4deb-9334-52b4ffc1ab4a.png"
+    },
+    {
+      "key": "16-constellation-forge",
+      "title": "Constellation Forge",
+      "category": "cosmos",
+      "tech": "WebGL · Canvas",
+      "tag": "Partikel",
+      "tagline": "Ein Partikelstrom. Drei eigenständige Produkte.",
+      "description": "Ein generatives Feld verzweigt sich in drei klar beschriftete Produktformen. Die Produktübersicht wird selbst zur interaktiven Installation.",
+      "motion": "Beim Produktwechsel ordnen sich dieselben Partikel zu Würfel, Kurve oder Medienraster.",
+      "prompt": "LABEL \"16 / CONSTELLATION FORGE\". Products themselves ARE the hero composition. No conventional headline-left illustration-right template. Top giant elegant lowercase \"yunamii.\" masthead stretching across desktop beneath minimal nav. Short personal headline \"Ideen werden Produkte.\" and supporting copy \"Ich verbinde Gestaltung und Entwicklung zu eigenständiger Software.\" Then a large extremely polished generative atelier display: ONE cyan particle stream enters from left and branches into THREE luminous code-drawn forms with clearly readable names: a wireframe voxel cube labelled \"Cubamii\", a precise equity-curve line labelled \"Katsumii\", and three outlined stacked media frames labelled \"Media Center / In Entwicklung\". Forms use only sparse points and line segments, no actual film images or cute voxel animals. Each product node is explicitly a selection target, never hidden as a mystery constellation. Katsumii active in warm amber border/selection underline; its clean HTML schematic journal preview unfolds as a connected panel below. Link \"katsumii.com ↗\" visible. Single fine continuous data path binds the composition. Dark navy with fine cyan points, silver type and tiny warm activity marks. Light porcelain with navy points/deep blue lines, no weak washed out cyan text. Dense technical craft in the artwork balanced with lots of surrounding whitespace. Tiny mono labels \"01 / CUBAMII\", \"02 / KATSUMII\", \"03 / MEDIA CENTER\". Mobile converts to a vertical branching timeline, one selected product preview and compact other nodes. Future interaction particles morph between geometric forms on selected product, readable HTML labels remain fixed. No fabricated metrics or logos. A serious indie software identity with a strong direct relation between art and products.",
+      "image_id": "8a4b1042-c9c6-4889-afd0-31b2c0952b90",
+      "saved_image": "reference/design-options/images/exec-8a4b1042-c9c6-4889-afd0-31b2c0952b90.png"
+    },
+    {
+      "key": "17-silk-current",
+      "title": "Silk Current",
+      "category": "japan",
+      "tech": "WebGL · SVG",
+      "tag": "Japanisch",
+      "tagline": "Präzise Linien, zu einer eigenen Form verflochten.",
+      "description": "Eine abstrakte Flechtstruktur übersetzt japanische Handwerkskunst in berechnete Linien. Sie verbindet Yunamiis weiche Formen mit Katsumiis technischer Farbigkeit.",
+      "motion": "Linien gleiten langsam durch die Flechtung; Nähe zum Cursor verändert ihre Spannung.",
+      "prompt": "LABEL \"17 / SILK CURRENT\". Signature inspired by Japanese kumihimo braiding, translated into a sleek mathematical sculpture: THREE very thin bundles of parallel parametric curves weave over and under each other into a loose asymmetric elongated knot, hanging diagonally across hero right side. Bundle 1 cyan, bundle 2 warm silver, bundle 3 deep petrol with only a tiny ember accent, no rainbow. Think precision generative line sculpture with gorgeous perspective and negative-space openings, not physical rope, silk photo or fabric texture. Every strand is a simple smooth computable line with controlled simulated lighting. The open braid loosely hints at letter y without a literal text logo replacing wordmark. It is NOT a ring, wave sheet, planet, torus or folded paper. Composition bold tight grotesk hero with cyan italic emphasis on left, braid partially extends into wide blank margins; highly editorial asymmetry, tiny mono craft captions. Headline \"Gestaltung trifft Code.\\nDaraus wird Yunamii.\" Body \"Ich entwickle Software mit einer eigenen Handschrift.\" CTA \"Produkte erkunden ↗\". Dark ink navy with crisp softly illuminated strands; light cool ivory with navy/deep teal and warm bronze strand shadows, maintain simple geometry. Product section a slim left product selector and larger right Katsumii schematic UI, with Cubamii and Media Center named. Section \"Eigenständig entwickelt\". Mobile stack headline, a compact open braid and the featured product; preserve readability and ample negative space. Future motion slow strand phase travel with elastic tension from pointer. No unrelated decorative clutter.",
+      "image_id": "6fd1be5c-d69c-4913-b522-66de934205b5",
+      "saved_image": "reference/design-options/images/exec-6fd1be5c-d69c-4913-b522-66de934205b5.png"
+    },
+    {
+      "key": "18-kinetic-manuscript",
+      "title": "Kinetic Manuscript",
+      "category": "japan",
+      "tech": "HTML · Canvas · SVG",
+      "tag": "Typografie",
+      "tagline": "Die Handschrift selbst wird zur Bewegung.",
+      "description": "Ein typografischer Entwurf, bei dem sich ein Partikelstrom zu präzisen Zeichen und geometrischen Signaturen ordnet. Die Gestaltung rückt die Person hinter der Software in den Vordergrund.",
+      "motion": "Partikel formen die Yunamii-Signatur und lösen sich beim Scrollen in Produktlinien auf.",
+      "prompt": "LABEL \"18 / KINETIC MANUSCRIPT\". A radical typography-led design, no familiar oversized abstract illustration on right. Giant perfectly readable live HTML-style display typography dominates a full-width hero in a carefully authored asymmetric editorial grid. Upper tiny label \"INDEPENDENT SOFTWARE DEVELOPER\", large headline exactly \"Eine Idee.\\nMeine Handschrift.\" with strong upright sans \"Eine Idee.\" and elegant expressive italic serif \"Meine Handschrift.\" The word yunamii appears as a second HUGE custom-looking thin geometric point-and-line signature along the lower hero, letters constructed from small cyan/navy points and hairline connections, completely readable as \"yunamii\", NOT fake code, random ASCII or Japanese text. A few particles peel from the last letters into fine branching lines that lead down into the three numbered product rows. Sparse warm orange punctuation. Large quiet margins and precise graphic alignment, gallery catalogue meets living data. Tiny sidebar personal copy \"Ich denke, gestalte und entwickle digitale Produkte — von der ersten Idee bis ins Detail.\" CTA \"Meine Produkte ↗\". Dark almost-black navy canvas with white/cyan type, light ivory with ink and saturated blue type. No gradient blob, glass card grid, photoreal background, tree or celestial object. This is a striking personal studio direction through type and motion alone. Under the massive generative signature use an elegant direct product index \"01 / Katsumii\", \"02 / Cubamii\", \"03 / Media Center\". Katsumii row expands into a small clean HTML/vector dashboard schematic and \"katsumii.com ↗\"; Cubamii line has geometric cube, Media Center \"In Entwicklung\". Mobile linebreaks intentionally redesigned, compact particle wordmark in a horizontal strip, stacked product rows. Future choreography particles assemble into signature on entrance then stream into product separators on scroll; actual headline never rasterized and stays accessible. Extremely polished creative professional wow through composition.",
+      "image_id": "35f3cc52-f7c6-431b-a683-c1c9c8892264",
+      "saved_image": "reference/design-options/images/exec-35f3cc52-f7c6-431b-a683-c1c9c8892264.png"
+    }
+  ]
+}
