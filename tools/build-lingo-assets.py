@@ -11,7 +11,7 @@ Sources live in source-assets/lingo/ (they are not deployed). They come from the
   words/*.webp      paper-collage pictures of words, for the word card: assets/pictures/
   maps/map_*.webp   the painted island of each course: assets/ui/day/
   scene/*.webp      the painted Japanese evening behind the "Practice" part: assets/ui/
-  icon-512.png      the app icon (the fox on a sky): docs/store/icon-512.png
+  icon-512.png      the app icon (the Shiba with a book): docs/store/icon-512.png
 
 Output (what the pages load):
   store/*.webp      the store graphics at 720 px width (shown at about 300 css px)
