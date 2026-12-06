@@ -85,7 +85,9 @@ Realistische Einschätzung: Der Kopfbegriff „nonogram" ist hart umkämpft (Pla
 - Bing: Site per Import aus der Search Console angelegt, Sitemap selbst eingereicht (Status „Processing“). IndexNow nicht aktiviert.
 - Impressum ist bereits ausgefüllt (Punkt 3 erledigt); der Kontakt-Button auf der Startseite verweist auf `impressum.html#kontakt`, der TODO-Kommentar dort ist offen.
 - Play (Cubamii): „nonogram“ steht schon in Titel, Kurz- und Langbeschreibung. Website-Feld von `https://yunamii.com` auf `https://yunamii.com/cubamii/` geändert (sofort veröffentlicht, Google nennt bis zu 1 Stunde bis zur Anzeige).
-- Offen: IndexNow, Prüfung der Indexierung nach 3–5 Tagen.
+- Indexierung (URL-Prüfung, 6. Dez 2026, ca. 22:45): **indexiert** `/`, `/cubamii/` (Breadcrumbs: 1 gültiges Element), `/lingua/`, `/guides/`, `/guides/learn-hangul/`. **Nicht indexiert:** `how-to-solve-3d-nonogram`, `what-is-a-nonogram`, `mandarin-tones` („Discovered – currently not indexed“); `japanese-writing-systems` und `/press/` („URL is unknown to Google“). Der Seitenbericht zeigt noch „Processing data“. Tageskontingent für Indexierungsanträge ausgeschöpft („Quota Exceeded“); ob die Anträge für die Artikel noch registriert wurden, ist unsicher.
+- Gecrawltes HTML `/cubamii/` (Punkt 1, teilweise): Head, Canonical, OG-Tags und JSON-LD (`MobileApplication`, `BreadcrumbList`) sind im gecrawlten HTML enthalten. Der Body war im Code-Viewer nicht vollständig lesbar, also nicht geprüft.
+- Offen: Indexierung für die fünf nicht indexierten URLs erneut beantragen (Kontingent setzt sich täglich zurück); Bing-Status prüfen; ungelesene Nachricht in der Search Console lesen; IndexNow.
 - **Baseline (6. Dez 2026, Laborwerte im Browser-Pane, ungedrosselt, kein PageSpeed-Score):** PageSpeed-API lieferte weiter 429, die Weboberfläche pagespeed.web.dev hing ohne Ergebnis. Gemessen wurde stattdessen per Performance-API der echten Seiten:
 
 | Seite | TTFB | Load | Anfragen | Übertragen | CLS | LCP-Element |
