@@ -59,9 +59,13 @@ Realistische Einschätzung: Der Kopfbegriff „nonogram" ist hart umkämpft (Pla
 | Produkt | Primär | Sekundär / Long-Tail |
 |---|---|---|
 | Marke | yunamii, yunamii studio | yunamii games, yunamii apps |
-| Cubamii | cubamii, 3d nonogram android | 3d nonogram game, voxel puzzle game, 3d logic puzzle, paint by numbers 3d, nonogram offline, how to solve 3d nonogram, relaxing puzzle game no ads |
+| Cubamii | cubamii, 3d nonogram android | 3d nonogram game, voxel puzzle game, 3d logic puzzle, paint by numbers 3d, how to solve 3d nonogram, nonogram offline (nur als „offline mit Premium“) |
 | Lingua | yunamii lingua, learn mandarin with pictures | learn japanese with pictures app, learn hangul app, picture flashcards mandarin, offline language app no account, hiragana/katakana/hangul lernen (später) |
 | Katsumii | katsumii, trading journal offline | offline trading journal desktop, trade journal no cloud, trading journal local data |
+
+**Keine Keywords, die der Seite widersprechen (Korrektur 6. Dez 2026):** Cubamii zeigt in der Gratis-Version Werbung und läuft nur mit Premium komplett offline. „no ads" und „offline" dürfen deshalb nur mit „Premium" als Bezug auftauchen; „relaxing puzzle game no ads" wurde gestrichen. Lingua dagegen darf „offline, no account, no ads" nennen (Stand der Seite; vor Release gegen den Store-Build prüfen, Abschnitt 7).
+
+**Titellänge:** Titel möglichst ≤ 60 Zeichen, sonst werden sie in den Suchergebnissen gekürzt. Am 6. Dez 2026 gekürzt: Lingua (64 → 49), Guides-Übersicht (64 → 55), Japanese-Guide (63 → 53), Mandarin-Guide (61 → 57).
 
 **Markenrecht:** „Picross" (u. a. Nintendo) nicht als Keyword in Titel/Überschriften verwenden; beschreibend „nonogram" / „paint by numbers" nutzen. Das vor jeder Verwendung rechtlich prüfen lassen.
 
@@ -105,8 +109,8 @@ Alles klein und ohne Redesign, im Stil der bestehenden Seiten.
 
 **Titel/Descriptions (Vorschlag, Zeichenlänge beachten)**
 - Start: `Yunamii Studio — Calm games and focused apps` (Produkte im Titel statt nur Slogan).
-- Cubamii: `Cubamii – 3D Nonogram Puzzle Game for Android | Yunamii`.
-- Lingua: `Yunamii Lingua – Learn Mandarin, Japanese & Korean with Pictures` (bei Release um „Android/iOS" und Store-Link ergänzen).
+- Cubamii: `Cubamii – 3D Nonogram Puzzle Game for Android | Yunamii`; Description seit 6. Dez 2026 mit „3D nonogram logic puzzle" (Begriff „logic puzzle" fehlte vorher in Title/Description).
+- Lingua: `Yunamii Lingua – Learn Mandarin, Japanese, Korean` (Stand 6. Dez 2026, gekürzt auf ≤ 60 Zeichen; „with Pictures" steht in Description und H1; bei Release um „Android/iOS" ergänzen).
 - Jede Description: Kernnutzen + Plattform + Preis/Modell (z. B. „free", „offline", „no account").
 
 **Zitierfähiger Einstieg pro Produktseite**: direkt unter dem H1 ein sichtbarer Definitionssatz („Cubamii is a 3D nonogram for Android where you …") und ein **Faktenblock** (Plattform, Preis/Modell, Sprache, offline ja/nein, Entwickler, Stand/Version). Das nutzen Menschen und AI-Antworten gleichermaßen.
