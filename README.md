@@ -56,9 +56,10 @@ The small build number at the bottom left of the footers (`<span class="footer-v
 
 ## Search engines
 
-- `site/robots.txt` allows everything and names `site/sitemap.xml`. The sitemap is kept by hand: add a new page there and give it a `<link rel="canonical">` with its `https://yunamii.com/…` address.
+- `site/robots.txt` allows everything and names `site/sitemap.xml`. The sitemap is generated: give a new page a `<link rel="canonical">` with its `https://yunamii.com/…` address, commit it, then run `python tools/build-sitemap.py` (`--check` only compares). It lists every page whose canonical is its own address and that is not `noindex`, with the date of its last commit as `<lastmod>`; redirect pages like `/lingo/` and the 404 page stay out.
 - Preview images for shared links (1200 × 630): `site/assets/brand/og-home.jpg` is a screenshot of the first screen of the main page (headless Edge, window 1200 × 630), `site/cubamii/assets/promo/og-cubamii.jpg` is `chisel-fox.webp` scaled and cropped, `/lingua/` uses its promo graphic. Take the screenshot again when the first screen changes.
-- The main page (studio and website) and `/cubamii/` (app, free offer, Play link) carry JSON-LD. Keep it in step with the page texts; add no ratings that do not exist. `/lingua/` gets app data once the app is released.
+- `/cubamii/` ends with a "Good to know" section (`#faq`): a quick-facts list and native `<details>` questions. Its texts repeat what the page and the store listing say: keep them in step. It has no FAQPage markup on purpose. The pages `/cubamii/` and `/lingua/` carry a BreadcrumbList.
+- The main page (studio, Cubamii and Katsumii as apps, website) and `/cubamii/` (app, free offer, Play link) carry JSON-LD. Keep it in step with the page texts; add no ratings that do not exist. `/lingua/` gets app data once the app is released.
 - After the first deploy: add `yunamii.com` as a domain property in [Google Search Console](https://search.google.com/search-console), put the TXT record it shows into the DNS at Cloudflare, verify, and submit `https://yunamii.com/sitemap.xml`.
 
 ## Licence

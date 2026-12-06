@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Yunamii Studio — Calm games, focused tools</title>
-  <meta name="description" content="Yunamii Studio is a small software studio making mobile and desktop apps: games, language learning and useful tools. Our first app, Cubamii, is a 3D puzzle for Android.">
+  <title>Yunamii Studio — Calm games and focused apps</title>
+  <meta name="description" content="Yunamii Studio makes calm games and focused apps: Cubamii, a 3D nonogram for Android, Lingua for learning languages (coming soon) and the Katsumii trading journal.">
   <meta name="theme-color" content="#0a3b52">
-  <meta property="og:title" content="Yunamii Studio — Calm games, focused tools">
-  <meta property="og:description" content="A small software studio making mobile and desktop apps: games, language learning and useful tools. Our first app, Cubamii, is a 3D puzzle for Android.">
+  <meta property="og:title" content="Yunamii Studio — Calm games and focused apps">
+  <meta property="og:description" content="Calm games and focused apps: Cubamii, a 3D nonogram for Android, Lingua for learning languages (coming soon) and the Katsumii trading journal.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Yunamii Studio">
   <meta property="og:url" content="https://yunamii.com/">
@@ -26,7 +26,28 @@
         "@id": "https://yunamii.com/#studio",
         "name": "Yunamii Studio",
         "url": "https://yunamii.com/",
-        "logo": "https://yunamii.com/assets/brand/yunamii-y.webp"
+        "logo": "https://yunamii.com/assets/brand/yunamii-y.webp",
+        "description": "A small software studio making mobile and desktop apps: games, language learning and useful tools."
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://yunamii.com/cubamii/#app",
+        "name": "Cubamii",
+        "description": "A 3D nonogram for Android: chisel away the empty cubes and uncover a hidden voxel model.",
+        "url": "https://yunamii.com/cubamii/",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Android 10 or newer",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.cubamii.game",
+        "publisher": { "@id": "https://yunamii.com/#studio" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://katsumii.com/#app",
+        "name": "Katsumii",
+        "description": "An offline trading journal for the desktop: net P&L, win rate, profit factor and a daily heatmap, across funded, challenge, personal and backtest accounts.",
+        "url": "https://katsumii.com/",
+        "applicationCategory": "FinanceApplication",
+        "publisher": { "@id": "https://yunamii.com/#studio" }
       },
       {
         "@type": "WebSite",
@@ -412,7 +433,7 @@
     <div class="footer shell">
       <a href="#top" class="logo" aria-label="Yunamii Studio, back to top"><span class="logomark" aria-hidden="true"></span><span class="logo-name" aria-hidden="true"></span></a>
       <span class="footer-note">Made with imagination, intention &amp; care.</span>
-      <span class="footer-links"><a href="impressum.html">Legal notice</a><a href="datenschutz.html">Privacy policy</a><span>© 2026 Yunamii Studio</span></span>
+      <span class="footer-links"><a href="cubamii/">Cubamii</a><a href="lingua/">Yunamii Lingua</a><a href="impressum.html">Legal notice</a><a href="datenschutz.html">Privacy policy</a><span>© 2026 Yunamii Studio</span></span>
       <span class="footer-trademark">Google Play is a trademark of Google LLC.</span>
       <span class="footer-version" data-build>dev</span>
     </div>

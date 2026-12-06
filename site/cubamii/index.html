@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Cubamii — a 3D nonogram for Android | Yunamii</title>
-  <meta name="description" content="Cubamii is a 3D nonogram for Android. Read the numbers, chisel away the empty cubes and uncover a hidden voxel model: an animal, a temple, a whole little world. No game account, free to play.">
+  <title>Cubamii – 3D Nonogram Puzzle Game for Android | Yunamii</title>
+  <meta name="description" content="Cubamii is a 3D nonogram puzzle game for Android. Chisel away the empty cubes and uncover a hidden voxel model. Free to play, no game account.">
   <meta name="theme-color" content="#0a3b52">
   <meta property="og:title" content="Cubamii — carve a block, find what hides inside">
   <meta property="og:description" content="A 3D nonogram for Android: chisel away the empty cubes and uncover a hidden voxel model. No game account, free to play.">
@@ -20,14 +20,41 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Yunamii Studio", "item": "https://yunamii.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Cubamii", "item": "https://yunamii.com/cubamii/" }
+        ]
+      },
+      {
     "@type": "MobileApplication",
+    "@id": "https://yunamii.com/cubamii/#app",
     "name": "Cubamii",
     "description": "A 3D nonogram for Android: chisel away the empty cubes and uncover a hidden voxel model.",
     "url": "https://yunamii.com/cubamii/",
     "image": "https://yunamii.com/cubamii/assets/promo/og-cubamii.jpg",
     "applicationCategory": "GameApplication",
+    "applicationSubCategory": "Puzzle",
     "operatingSystem": "Android 10 or newer",
+    "inLanguage": ["en", "de", "zh-TW"],
     "installUrl": "https://play.google.com/store/apps/details?id=com.cubamii.game",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.cubamii.game",
+    "screenshot": [
+      "https://yunamii.com/cubamii/assets/store/read-the-numbers.webp",
+      "https://yunamii.com/cubamii/assets/store/layer-by-layer.webp",
+      "https://yunamii.com/cubamii/assets/store/hidden-figure.webp",
+      "https://yunamii.com/cubamii/assets/store/collection.webp"
+    ],
+    "featureList": [
+      "3D nonogram puzzles on a block of cubes",
+      "Chisel, paint and inspect tools; X-ray and layer peeling",
+      "Hints and undo",
+      "Four collections: animals, landmarks, vehicles and dioramas",
+      "A daily puzzle and a weekly challenge",
+      "No game account"
+    ],
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -40,6 +67,8 @@
       "url": "https://yunamii.com/",
       "logo": "https://yunamii.com/assets/brand/yunamii-y.webp"
     }
+      }
+    ]
   }
   </script>
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
@@ -90,7 +119,7 @@
     <div class="shell head-in">
       <a href="../" class="logo" aria-label="Yunamii Studio — home"><span class="logomark" aria-hidden="true"></span><span class="logo-name" aria-hidden="true"></span></a>
       <nav class="desktop-nav" aria-label="Main navigation">
-        <a href="#how">How it plays</a><a href="#app">The App</a><a href="#plans">Free to play</a><a href="#calm">Calm</a>
+        <a href="#how">How it plays</a><a href="#app">The App</a><a href="#plans">Free to play</a><a href="#calm">Calm</a><a href="#faq">FAQ</a>
       </nav>
       <div class="head-actions"><a href="#get" class="pill">Get the app <span aria-hidden="true">↗</span></a></div>
       <button type="button" class="hamburger" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileOverlay"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" fill="none"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
@@ -353,6 +382,63 @@
       </div>
     </section>
 
+    <!-- ============ GOOD TO KNOW: quick facts and questions (the answers repeat what the page and the store listing say) ============ -->
+    <section class="faq shell" id="faq" aria-labelledby="faqTitle">
+      <div class="section-head reveal">
+        <div><div class="section-kicker">GOOD TO KNOW</div><h2 class="section-title" id="faqTitle">Questions, <em>answered.</em></h2></div>
+        <p class="section-note">The short version first.</p>
+      </div>
+      <div class="faq-grid reveal">
+        <dl class="spec">
+          <div><dt>What it is</dt><dd>A 3D nonogram puzzle game: chisel a block to uncover a hidden voxel model</dd></div>
+          <div><dt>Platform</dt><dd>Android 10 or newer, on Google Play</dd></div>
+          <div><dt>Price</dt><dd>Free to play. Premium is a one-time purchase, no subscription</dd></div>
+          <div><dt>Ads</dt><dd>In the free version; Premium removes them</dd></div>
+          <div><dt>Account</dt><dd>No game account; your progress stays on your phone</dd></div>
+          <div><dt>Languages</dt><dd>English, German and Traditional Chinese</dd></div>
+          <div><dt>Made by</dt><dd><a class="text-link" href="../">Yunamii Studio</a></dd></div>
+        </dl>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>What is a 3D nonogram?</summary>
+            <p>A nonogram is a logic puzzle in which number clues tell you which cells of a grid belong to a picture. In a 3D nonogram the grid is a block. The clues sit on the cubes along all three axes and tell you how many cubes of a hidden model lie in each row. In Cubamii you chisel away every cube that does not belong, and the voxel model appears.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I solve a Cubamii puzzle?</summary>
+            <p>Read the clue on a row: a 3 means three cubes of the model sit in it, a circle around the number means they are split into two groups, a square into three or more. A 0 means the row is empty, so you can chisel its cubes away. Mark the cubes you know belong to the model. When a row hides behind another, turn the block, peel away single layers or switch on X-ray. A hint and undo are always there.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What happens if I chisel a wrong cube?</summary>
+            <p>If you cut a cube that belongs to the model, the game refuses the cut and counts the mistake. You can also play with stricter rules or time challenges.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is Cubamii free?</summary>
+            <p>Yes, to start with. All animals and the first three motifs of every other category are included for free. Premium is a one-time purchase that removes the ads and unlocks all packs and the gold material. Landmarks, vehicles and dioramas are also sold as single packs. There is no subscription.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does Cubamii have ads?</summary>
+            <p>Without Premium, yes: an occasional full-screen ad when a new puzzle opens, and videos you choose to watch for a hint. Premium removes the ads.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does Cubamii work offline?</summary>
+            <p>Entirely with Premium. The free version needs a connection now and then for its ads.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do I need an account?</summary>
+            <p>No. Cubamii needs no game account: open it and start. Your progress stays on your phone.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Which Android versions and languages does it support?</summary>
+            <p>Android 10 and newer. The app is available in English, German and Traditional Chinese.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is there a daily puzzle?</summary>
+            <p>Yes: a new puzzle every day and a bigger challenge every week.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ GET IT ============ -->
     <section class="bottom-cta" id="get">
       <div class="branch-wrap branch-wrap--cta" aria-hidden="true">
@@ -374,7 +460,7 @@
     <div class="footer shell">
       <a href="../" class="logo" aria-label="Yunamii Studio, back to the main page"><span class="logomark" aria-hidden="true"></span><span class="logo-name" aria-hidden="true"></span></a>
       <span class="footer-note">Made with imagination, intention &amp; care.</span>
-      <span class="footer-links"><a href="../">Yunamii Studio</a><a href="../impressum.html">Legal notice</a><a href="../datenschutz.html">Privacy policy</a><a href="terms/">Terms</a><span>© 2026 Yunamii Studio</span></span>
+      <span class="footer-links"><a href="../">Yunamii Studio</a><a href="../lingua/">Yunamii Lingua</a><a href="../impressum.html">Legal notice</a><a href="../datenschutz.html">Privacy policy</a><a href="terms/">Terms</a><span>© 2026 Yunamii Studio</span></span>
       <span class="footer-trademark">Google Play is a trademark of Google LLC.</span>
       <span class="footer-version" data-build>dev</span>
     </div>
@@ -384,7 +470,7 @@
 <div class="mobile-overlay" id="mobileOverlay" aria-hidden="true">
   <nav class="mobile-menu" aria-label="Mobile navigation">
     <button class="close-menu" id="closeMenu" type="button" aria-label="Close menu">✕</button>
-    <a href="#how">How it plays</a><a href="#app">The App</a><a href="#plans">Free to play</a><a href="#calm">Calm</a><a href="#get">Get the app</a>
+    <a href="#how">How it plays</a><a href="#app">The App</a><a href="#plans">Free to play</a><a href="#calm">Calm</a><a href="#faq">FAQ</a><a href="#get">Get the app</a>
   </nav>
 </div>
 
